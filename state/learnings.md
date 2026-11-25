@@ -13,6 +13,7 @@ Scopes: `all` · `capture` · `people` · `reviews` · `planning` · `format` ·
 
 ## Active Learnings
 
+- 2026-11-25 · planning · Treat the proposed repo split as reducing cognitive load and streamlining workflows, not as a sensitivity measure. · AC clarified the intent.
 - 2026-10-14 · git · Never commit without AC's explicit OK; show the changes first. · AC reviews everything before it lands.
 - 2026-10-14 · git · Commit straight to `main`; AC pushes to GitHub himself. · Single-owner repo; sandbox can't reach GitHub.
 - 2026-10-14 · format · Keep markdown tables column-aligned and preserve CRLF line endings. · AC reads the files directly in VS Code.

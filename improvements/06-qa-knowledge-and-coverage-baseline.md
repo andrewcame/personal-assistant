@@ -2,9 +2,9 @@
 id: IMP-06
 tag: Coverage baseline
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: in-progress
+horizon: now
+updated: 2026-11-25
 pillars: [P2]
 focus: [automation]
 jd: [JD-09]
@@ -23,6 +23,7 @@ people: []
 
 ## Objective
 
+- **Current focus (2026-11-25):** a lightweight view of retained automation coverage, run cadence and results, owners, gaps and unreliable tests.
 - Establish a usable functional journey map in Miro and a maintainable QA reference in Confluence for end-to-end results, scripts, caveats, and links to Jira-based metrics and coverage tracking.
 - Start with explicit known gaps and named locations; do not wait for an exhaustive catalogue before making the reference useful.
 
@@ -35,6 +36,10 @@ people: []
 - Originating recommendation: Self
 
 ## Actions & Progress
+
+### 2026-11-25
+
+- Revived in Now as a lightweight view of retained automation: packs and journeys covered, run cadence and results, owners, known gaps and unreliable tests. No commitment to Report Portal.
 
 ### 2026-11-16 (legacy review)
 
@@ -74,22 +79,23 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 ## Roadmap
 
-| ID       | Step                                                                             | Owner | Depends on         | Status | Card                                                                                 |
-|----------|----------------------------------------------------------------------------------|-------|--------------------|--------|--------------------------------------------------------------------------------------|
-| IMP-06.1 | Build Miro functional QA board (first functional map)                            | AC    | —                  | later  | —                                                                                    |
-| IMP-06.2 | Decide home of QA docs and Confluence structure                                  | AC    | —                  | later  | —                                                                                    |
-| IMP-06.3 | Create Confluence automation links page                                          | AC    | IMP-06.2           | later  | —                                                                                    |
-| IMP-06.4 | Link references to Jira metrics and coverage items                               | AC    | IMP-06.3, IMP-04.2 | later  | —                                                                                    |
-| IMP-06.5 | Draft first-pass coverage register                                               | AC    | IMP-06.1, CH-07.2  | later  | —                                                                                    |
-| IMP-06.6 | Create Confluence pages for the manual and automation packs and their run status | AC    | IMP-06.2           | later  | —                                                                                    |
+| ID       | Step                                                                             | Owner | Depends on         | Status | Card                                                 |
+|----------|----------------------------------------------------------------------------------|-------|--------------------|--------|------------------------------------------------------|
+| IMP-06.1 | Build Miro functional QA board (first functional map)                            | AC    | —                  | later  | —                                                    |
+| IMP-06.2 | Decide home of QA docs and Confluence structure                                  | AC    | —                  | later  | —                                                    |
+| IMP-06.3 | Create Confluence automation links page                                          | AC    | IMP-06.2           | later  | —                                                    |
+| IMP-06.4 | Link references to Jira metrics and coverage items                               | AC    | IMP-06.3, IMP-04.2 | later  | —                                                    |
+| IMP-06.5 | Draft first-pass coverage register                                               | AC    | IMP-06.1, CH-07.2  | later  | —                                                    |
+| IMP-06.6 | Create Confluence pages for the manual and automation packs and their run status | AC    | IMP-06.2           | later  | —                                                    |
+| IMP-06.7 | Map retained automation coverage, results, ownership and gaps                    | AC    | —                  | doing  | Map automation coverage, results, ownership and gaps |
 
 ## Status & Next Action
 
-_2026-11-10: triaged as **leave in a good place** ([CH-13](../challenges/13-2027-business-direction-transition.md)). The coverage register doubles as a handover inventory of what we test and where; feeds CH-13.2. Stays in Later._
+_2026-11-10: triaged as **leave in a good place** ([CH-13](../challenges/13-2027-business-direction-transition.md)); superseded by the 2026-11-25 revival above._
 
 **Status:** In progress
 
-**Next action:** Complete the first functional map, agree the Confluence structure for end-to-end material, and link each reference to the relevant Jira coverage or metrics item.
+**Next action:** Map the retained packs, their coverage, run cadence, results, owners and known gaps (IMP-06.7).
 
 ## Outcome
 

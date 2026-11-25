@@ -2,7 +2,7 @@
 
 _Working memory. Every agent reads this first; Capture and the weekly review update it. Keep it to one screen: only **Upcoming** and **Recent Decisions** live here. Everything else belongs on a record: progress in its log, tasks as Notion cards or roadmap steps, waiting-on as roadmap steps owned by the other person._
 
-**Updated:** 2026-11-16
+**Updated:** 2026-11-25
 
 _Format: the dashboard reads **Upcoming** only (one point per bullet, starting with the record, e.g. `IMP-08 Short label — the point`, or `General — …`). Focus comes from Notion To Do cards._
 
@@ -12,12 +12,14 @@ _Format: the dashboard reads **Upcoming** only (one point per bullet, starting w
 - IMP-08 Objectives & reviews — EOY reviews due by 2027-01-15.
 - IMP-08 Objectives & reviews — all three Manager objectives are in [goals/2026-objectives.md](../goals/2026-objectives.md); next is AC's comments on each (objective 3 stakeholders so far: CR and LK).
 - IMP-10 BrowserStack — closed 2026-11-16: renewal could not be cancelled; about $3k saving negotiated; one more year, not renewed after (around 2027-11-22).
-- CH-13 2027 transition — plan confirmed 2026-11-13: web, app and join go to white label; the PureGym website landing page and content stay; the ecosystem card is Done (2026-11-16); handover timeline next.
+- CH-13 2027 transition — UK/CH migration estimated February 2027, possibly later; retained frontend scope and ownership remain provisional.
 - IMP-19 Agentic QA — AC upskilling on Foundry (first task); QA approach for agentic business workflows follows.
 - General — Notion Done clear-out next due 2026-11-20 (last clear-out: 2026-11-06; legacy card archive 2026-11-16).
 - General — next weekly review on Friday 2026-11-20.
 
 ## Recent Decisions
+
+- 2026-11-25 — Driving theme: protect peak and migrate safely while preparing for the next direction. CH-14 Frontend automation, IMP-06 Coverage baseline, CH-09 Mobile coverage (Android now; iOS later decision) and IMP-01 Staging SRE are Now; IMP-20 Portal E2E is Next, dependent on IMP-02 Member data for implementation. Other candidate decisions are in CH-13 2027 transition.
 
 - 2026-11-20 — IMP-08 Objectives & reviews: Manager objective 3 set as "Build credibility and trust with key business stakeholders" (business stakeholders only; the team side is covered by objective 1). Business Operator lens. GL had suggested Vivamo; AC has had little contact with those stakeholders, so it is general. New alias LK (Finance Manager) added to people.md.
 

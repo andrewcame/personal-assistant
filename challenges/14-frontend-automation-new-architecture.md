@@ -1,0 +1,56 @@
+---
+id: CH-14
+tag: Frontend automation
+type: challenge
+status: open
+horizon: now
+updated: 2026-11-25
+pillars: [P4, P5, P8]
+focus: [automation]
+jd: [JD-05, JD-06, JD-09]
+jira: []
+outcome:
+goals: []
+links: [CH-13, IMP-06]
+people: []
+---
+
+# Challenge 14 — Frontend Automation For The New Architecture
+
+## Context
+
+- AC's current understanding is that the Pico landing page may remain in `pico.frontend`, while Join and Sign In move to Exerp white label. The frontend would use Exerp APIs rather than the Pico backend; the retained scope and ownership remain to be confirmed.
+- Existing frontend automation may need its test data from Exerp APIs rather than Supergraph. This is the intended end-state challenge, not an interim Pico backend strategy.
+- The previous December migration target is now estimated at February 2027, potentially later; [CH-13](13-2027-business-direction-transition.md) tracks the transition.
+
+## Challenge
+
+How do we adapt `pico.frontend` automation to the new architecture, retaining useful coverage and obtaining the data it needs?
+
+## Questions To Explore
+
+- Which current tests cover retained journeys, and which should stay, change or retire?
+- What data and Exerp API access does each retained test need?
+- Who will own and run the resulting automation?
+
+## Initial Position
+
+Explore the repository and inventory the tests first. Use the findings and confirmed architecture to decide the end-state coverage and data approach before updating the tests.
+
+## Roadmap
+
+| ID      | Step                                                               | Owner | Depends on | Status | Ticket | Card                                                 |
+|---------|--------------------------------------------------------------------|-------|------------|--------|--------|------------------------------------------------------|
+| CH-14.1 | Explore pico.frontend tests relevant to the new architecture       | AC    | —          | doing  | —      | Explore pico.frontend tests for the new architecture |
+| CH-14.2 | Decide which tests stay, change or retire and how they obtain data | AC    | CH-14.1    | later  | —      | —                                                    |
+| CH-14.3 | Update and verify retained tests for the confirmed architecture    | AC    | CH-14.2    | later  | —      | —                                                    |
+
+## Status & Next Action
+
+**Status:** Open — architecture and future ownership remain provisional.
+
+**Next action:** Explore the `pico.frontend` repository and identify the existing tests in scope.
+
+## Outcome
+
+_Set on closure: achievement, evidence, both or none._

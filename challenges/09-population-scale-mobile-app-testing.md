@@ -2,9 +2,9 @@
 id: CH-09
 tag: Mobile coverage
 type: challenge
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: open
+horizon: now
+updated: 2026-11-25
 pillars: [P4, P8]
 focus: [automation]
 jd: [JD-05]
@@ -94,6 +94,8 @@ _The questions below are for Phase 2. Phase 1 scope and questions sit in the [Ji
 
 ## Initial Position
 
+_2026-11-25: the current implementation scope is Android for the simplified app, assigned to AC. The initiative retains Android and iOS in its overall scope; revisit iOS after Android coverage. Population-scale work remains later._
+
 Reliable basic coverage comes first. Population-scale testing adds little while the existing tests fail for app, framework or pipeline reasons, so Phase 2 waits until Phase 1 has a stable pack running in the pipelines.
 
 Passing a function on a few devices is necessary evidence, but it is not evidence that the app will behave reliably across the member population. The strategy should retain focused functional testing while adding a population-oriented layer for the journeys where low-incidence failure has meaningful member or business impact.
@@ -126,31 +128,38 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 ## Actions & Progress
 
+### 2026-11-25
+
+- Revived in Now. Rescope the Appium initiative around the current simplified app, keeping both Android and iOS in the overall initiative but limiting current work to Android, owned by AC. Decide whether to reopen iOS after Android coverage is in place.
+
 ### 2026-11-16 (legacy review)
 
 - Moved to legacy at AC's review of every record under the 2027 transition: the new business direction overtakes it. Kept for reference; see Legacy Value below.
 
 ## Roadmap
 
-| ID       | Step                                                                                                                        | Owner | Depends on                | Status | Ticket  | Card                                                              |
-|----------|-----------------------------------------------------------------------------------------------------------------------------|-------|---------------------------|--------|---------|-------------------------------------------------------------------|
-| CH-09.1  | Phase 2: Analyse a recent low-incidence escaped app defect                                                                  | AC    | CH-09.8                   | later  | —       | —                                                                 |
-| CH-09.2  | Phase 2: Define PoC journey, member states and variations                                                                   | AC    | CH-09.1                   | later  | —       | —                                                                 |
-| CH-09.3  | Phase 2: Set execution count and frequency for target incidence                                                             | AC    | CH-09.2                   | later  | —       | —                                                                 |
-| CH-09.4  | Phase 2: Confirm per-run data generation and replay evidence                                                                | AC    | CH-09.2                   | later  | —       | —                                                                 |
-| CH-09.5  | Phase 2: Run PoC through the existing Appium pipeline                                                                       | AC    | CH-09.3, CH-09.4, CH-09.6 | later  | —       | —                                                                 |
-| CH-09.6  | Phase 1: Stabilise and baseline existing Appium tests (epic 1)                                                              | AC    | —                         | later  | APP-352 | —                                                                 |
-| CH-09.7  | Phase 1: Optimise pipeline runs for maximum value and benefit (epic 2)                                                      | AC    | CH-09.6                   | later  | APP-353 | —                                                                 |
-| CH-09.8  | Phase 1: Write simpler Appium tests for functionality not changing in the app simplification work (epic 3, not yet written) | AC    | CH-09.6                   | later  | —       | —                                                                 |
-| CH-09.9  | Phase 1: Receive the app simplification tickets so the third epic can be scoped                                             | AC    | —                         | done   | —       | —                                                                 |
-| CH-09.10 | Phase 1: Adopt dynamic member creation for the app's web journeys                                                           | AC    | IMP-02.8                  | later  | —       | —                                                                 |
-| CH-09.11 | Phase 1: Document remaining coverage after the first pass and define the follow-on                                          | AC    | CH-09.7                   | later  | —       | —                                                                 |
+| ID       | Step                                                                                                                        | Owner | Depends on                | Status | Ticket  | Card                                             |
+|----------|-----------------------------------------------------------------------------------------------------------------------------|-------|---------------------------|--------|---------|--------------------------------------------------|
+| CH-09.1  | Phase 2: Analyse a recent low-incidence escaped app defect                                                                  | AC    | CH-09.8                   | later  | —       | —                                                |
+| CH-09.2  | Phase 2: Define PoC journey, member states and variations                                                                   | AC    | CH-09.1                   | later  | —       | —                                                |
+| CH-09.3  | Phase 2: Set execution count and frequency for target incidence                                                             | AC    | CH-09.2                   | later  | —       | —                                                |
+| CH-09.4  | Phase 2: Confirm per-run data generation and replay evidence                                                                | AC    | CH-09.2                   | later  | —       | —                                                |
+| CH-09.5  | Phase 2: Run PoC through the existing Appium pipeline                                                                       | AC    | CH-09.3, CH-09.4, CH-09.6 | later  | —       | —                                                |
+| CH-09.6  | Phase 1: Stabilise and baseline existing Appium tests (epic 1)                                                              | AC    | —                         | later  | APP-352 | —                                                |
+| CH-09.7  | Phase 1: Optimise pipeline runs for maximum value and benefit (epic 2)                                                      | AC    | CH-09.6                   | later  | APP-353 | —                                                |
+| CH-09.8  | Phase 1: Write simpler Appium tests for functionality not changing in the app simplification work (epic 3, not yet written) | AC    | CH-09.6                   | later  | —       | —                                                |
+| CH-09.9  | Phase 1: Receive the app simplification tickets so the third epic can be scoped                                             | AC    | —                         | done   | —       | —                                                |
+| CH-09.10 | Phase 1: Adopt dynamic member creation for the app's web journeys                                                           | AC    | IMP-02.8                  | later  | —       | —                                                |
+| CH-09.11 | Phase 1: Document remaining coverage after the first pass and define the follow-on                                          | AC    | CH-09.7                   | later  | —       | —                                                |
+| CH-09.12 | Rescope the Appium initiative for the simplified app: Android now, revisit iOS after coverage                               | AC    | —                         | doing  | —       | Rescope Appium initiative for the simplified app |
+| CH-09.13 | Implement Android coverage for the simplified app                                                                           | AC    | CH-09.12                  | later  | —       | —                                                |
+| CH-09.14 | Decide whether to reopen iOS coverage after the Android coverage is in place                                                | AC    | CH-09.13                  | later  | —       | —                                                |
 
 ## Status & Next Action
 
-**Status:** Open — captured on 2026-09-24; rescoped 2026-10-27 to cover reliable mobile coverage first (Phase 1, via the Jira epics) and population-scale testing second (Phase 2). Moved to Later on 2026-11-10 (not started; 2027 direction, CH-13).
+**Status:** Open — revived in Now on 2026-11-25; Android is the current implementation scope for the simplified app, with iOS retained in the overall initiative for a later decision.
 
-**Next action (Phase 1):** none. The team will not manage the app in 2027; close with `outcome: none` once CH-13 confirms what of our ecosystem remains (for example, whether the existing Appium tests are kept).
+**Next action (Phase 1):** Rescope the Appium initiative for Android work on the simplified app (CH-09.12); revisit iOS after Android coverage.
 
 **Next action (Phase 2, later):**
 

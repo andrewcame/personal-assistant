@@ -2,9 +2,9 @@
 id: IMP-01
 tag: Staging SRE
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: in-progress
+horizon: now
+updated: 2026-11-25
 pillars: [P5]
 focus: [productivity]
 jd: [JD-06]
@@ -34,6 +34,10 @@ people: [JT]
 - Originating recommendation: Self / Leadership in-office discussion
 
 ## Actions & Progress
+
+### 2026-11-25
+
+- Revived in Now for peak: AC will resume automating the morning staging checks. Findings and any recovery remain subject to human triage.
 
 ### 2026-11-16 (legacy review)
 
@@ -102,23 +106,23 @@ _Proposal based on the 2026-09-14 discovery guidance; validate ownership, escala
 
 ## Roadmap
 
-| ID       | Step                                                                              | Owner | Depends on | Status  | Card                                                        |
-|----------|-----------------------------------------------------------------------------------|-------|------------|---------|-------------------------------------------------------------|
-| IMP-01.1 | Offer to own staging first-response triage                                        | AC    | —          | done    | —                                                           |
-| IMP-01.2 | Complete DevEx/Platform monitoring walkthrough                                    | AC    | —          | done    | —                                                           |
-| IMP-01.3 | Run staging first-response checks manually                                        | AC    | IMP-01.2   | done    | —                                                           |
-| IMP-01.4 | Confirm daily first-response routine with DevEx/Platform                          | AC    | IMP-01.2   | dropped | —                                                           |
-| IMP-01.5 | Look into staging DLQ issues                                                      | AC    | —          | later   | —                                                           |
-| IMP-01.6 | Scope Claude running the morning staging checks (what it reads, what stays human) | AC    | IMP-01.3   | later   | —                                                           |
-| IMP-01.7 | Pilot Claude-run morning checks; AC triages and fixes findings                    | AC    | IMP-01.6   | later   | —                                                           |
-| IMP-01.8 | Speak to PDEX about the staging environment to get control of it                  | AC    | —          | done    | Speak to PDEX about the staging environment                 |
-| IMP-01.9 | Write up the daily staging routine and alert runbook so it can be handed over     | AC    | —          | later   | —                                                           |
+| ID       | Step                                                                              | Owner | Depends on | Status  | Card                                            |
+|----------|-----------------------------------------------------------------------------------|-------|------------|---------|-------------------------------------------------|
+| IMP-01.1 | Offer to own staging first-response triage                                        | AC    | —          | done    | —                                               |
+| IMP-01.2 | Complete DevEx/Platform monitoring walkthrough                                    | AC    | —          | done    | —                                               |
+| IMP-01.3 | Run staging first-response checks manually                                        | AC    | IMP-01.2   | done    | —                                               |
+| IMP-01.4 | Confirm daily first-response routine with DevEx/Platform                          | AC    | IMP-01.2   | dropped | —                                               |
+| IMP-01.5 | Look into staging DLQ issues                                                      | AC    | —          | later   | —                                               |
+| IMP-01.6 | Scope Claude running the morning staging checks (what it reads, what stays human) | AC    | IMP-01.3   | doing   | Scope Claude running the morning staging checks |
+| IMP-01.7 | Pilot Claude-run morning checks; AC triages and fixes findings                    | AC    | IMP-01.6   | later   | —                                               |
+| IMP-01.8 | Speak to PDEX about the staging environment to get control of it                  | AC    | —          | done    | Speak to PDEX about the staging environment     |
+| IMP-01.9 | Write up the daily staging routine and alert runbook so it can be handed over     | AC    | —          | later   | —                                               |
 
 ## Status & Next Action
 
-**Status:** In progress — marked **leave in a good place** in the 2027 transition triage (CH-13, 2026-11-10): stop at a documented, hand-over-ready routine.
+**Status:** In progress — revived for peak on 2026-11-25.
 
-**Next action:** Write up the daily routine and alert runbook (IMP-01.9), working through the DLQ issues found so far.
+**Next action:** Resume automating the morning staging checks, starting with their scope and human triage boundary (IMP-01.6).
 
 _Superseded 2026-10-16:_ confirm the daily routine with DevEx/Platform first (not needed).
 

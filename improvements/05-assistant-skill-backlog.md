@@ -4,7 +4,7 @@ tag: Assistant
 type: improvement
 status: in-progress
 horizon: next
-updated: 2026-11-16
+updated: 2026-11-25
 pillars: [P9]
 focus: [productivity]
 jd: [JD-07]
@@ -30,6 +30,10 @@ Identify and add only the skills that remove repeated procedural guidance withou
 - Originating recommendation: self
 
 ## Actions & Progress
+
+### 2026-11-25
+
+- AC proposed separate, streamlined work and people repositories with a thin shared harness for personal rules of engagement, wording, communications and report style. The purpose is reduced cognitive load, not sensitivity. Design is a later step; no split has been agreed or started.
 
 ### 2026-11-16 (legacy review)
 
@@ -93,6 +97,7 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 | IMP-05.8  | Scope a QA automation-standards harness ahead of GL's 2027 harness     | AC    | —          | later  | —                                                   |
 | IMP-05.9  | Compare Rovo with Claude + MCP for Jira and Confluence                 | AC    | —          | later  | —                                                   |
 | IMP-05.10 | Trial Cloudflare AI on a small agentic tool; share with the AI chapter | AC    | —          | next   | Trial Cloudflare AI on a small agentic tool         |
+| IMP-05.11 | Design streamlined work and people repos with a thin shared harness    | AC    | —          | later  | —                                                   |
 
 ## Status & Next Action
 

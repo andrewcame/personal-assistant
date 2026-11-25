@@ -4,14 +4,14 @@ tag: 2027 transition
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-16
+updated: 2026-11-25
 pillars: [P1, P6]
 focus: [people, ownership]
 jd: []
 jira: []
 outcome:
 goals: []
-links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, CH-09]
+links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, IMP-20, CH-09, CH-14]
 people: []
 ---
 
@@ -20,7 +20,7 @@ people: []
 ## Context
 
 - On 2026-11-10 AC saw a preview of the 2027 business direction ([Leadership Direction, 2026-11-10](../context/leadership-direction.md)): web and app technology moves to a third party; the QA team pivots to building agentic workflows for other areas of the business; for the rest of 2026 the aim is to "get done what we can" and leave things in a good place.
-- It is a preview, not an announcement. AC's understanding (2026-11-10) is that, whatever the outcome, the team will not manage any of the systems. The open question is therefore **what of our ecosystem remains**: which test packs, pipelines, environments, tools and documentation the third party keeps, and which are retired. AC expects it to be confirmed around the end of 2026.
+- It is a preview, not an announcement. AC's understanding on 2026-11-10 was that the team would not manage any of the systems. The 2026-11-25 update below raises possible continued frontend support; future ownership remains unconfirmed.
 - It changes the driving theme ([horizons.md](../context/my-role/horizons.md)) and most of the improvement plan.
 
 ## The Challenge
@@ -54,13 +54,22 @@ people: []
 
 ## Status & Next Action
 
-**Status:** Open — plan confirmed at the Friday catch-up on 2026-11-13 (web, app and join to white label); handover timeline and what of our ecosystem remains still to confirm.
+**Status:** Open — migration timing, retained frontend scope, support ownership and handover remain to confirm; see the 2026-11-25 update.
 
 **Next action:** Confirm the handover timeline and who leads it on each side (CH-13.3).
 
 ## Outcome
 
 _Fill when resolved or closed: where the result landed (achievement or team evidence) and set `outcome:` above (achievement | evidence | both | none)._
+
+## 2026-11-25 Update — peak and revised transition
+
+- AC's current estimate for the UK/CH move from Pico to Exerp white label is February 2027, potentially later, against the original end-of-December target.
+- The Pico landing page in `pico.frontend` may remain; AC currently understands Join and Sign In would be Exerp journeys, and the frontend would use Exerp APIs rather than the Pico backend. Continued support of the frontend and its automation is possible; scope and ownership are not confirmed.
+- Pico backend improvements are unlikely. Frontend automation may need data from Exerp APIs instead of Supergraph; [CH-14 Frontend automation](14-frontend-automation-new-architecture.md) covers the intended end state.
+- The team will support January peak and expects to finish the microsite sunset and remove old services, subject to the actual migration.
+- AC's triage: CH-07 E2E continuity remains parked because LM is expected to be around for peak and no new features are planned. CH-10 Pico source of truth stays parked unless Pico backend returns. CH-12 Exerp release risk and IMP-09 Exerp release process stay parked pending confirmed scope; AC has put a process in place for Pico. IMP-12 Domain ownership remains parked because ownership is clear for now and domains may change. IMP-18 In-app Join test waits for confirmed Join scope and ownership; IMP-03 Load testing remains parked for lack of time.
+- IMP-02 Member data continues; new IMP-20 Portal E2E follows its member-creation initiative. IMP-01 Staging SRE, IMP-06 Coverage baseline and CH-09 Mobile coverage return to Now with narrowed current work.
 
 ## 2026-11-16 Update — ecosystem card Done
 
