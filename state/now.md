@@ -20,6 +20,8 @@ _Format: the dashboard reads **Upcoming** only (one point per bullet, starting w
 
 ## Recent Decisions
 
+- 2026-11-26 — CH-09 Mobile coverage: rescoping the Appium initiative for the simplified app is done; Android coverage is now the next task.
+
 - 2026-11-26 — GL discussion: scope migration QA support with LC (IMP-21 Exerp migration QA); explore AI-driven brochure checks (CH-14 Frontend automation) and a shared outcome-focused agentic QA approach (IMP-19 Agentic QA). MP and Finance is a possible partnership, not an assignment.
 
 - 2026-11-25 — Driving theme: protect peak and migrate safely while preparing for the next direction. CH-14 Frontend automation, IMP-06 Coverage baseline, CH-09 Mobile coverage (Android now; iOS later decision) and IMP-01 Staging SRE are Now; IMP-20 Portal E2E is Next, dependent on IMP-02 Member data for implementation. Other candidate decisions are in CH-13 2027 transition.

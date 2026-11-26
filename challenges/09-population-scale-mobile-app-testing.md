@@ -4,7 +4,7 @@ tag: Mobile coverage
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-25
+updated: 2026-11-26
 pillars: [P4, P8]
 focus: [automation]
 jd: [JD-05]
@@ -132,6 +132,10 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 - Revived in Now. Rescope the Appium initiative around the current simplified app, keeping both Android and iOS in the overall initiative but limiting current work to Android, owned by AC. Decide whether to reopen iOS after Android coverage is in place.
 
+### 2026-11-26
+
+- CH-09.12 rescoping the Appium initiative is done. Start CH-09.13 implementing Android coverage for the simplified app, targeting around 10 tests.
+
 ### 2026-11-16 (legacy review)
 
 - Moved to legacy at AC's review of every record under the 2027 transition: the new business direction overtakes it. Kept for reference; see Legacy Value below.
@@ -151,15 +155,15 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 | CH-09.9  | Phase 1: Receive the app simplification tickets so the third epic can be scoped                                             | AC    | —                         | done   | —       | —                                                |
 | CH-09.10 | Phase 1: Adopt dynamic member creation for the app's web journeys                                                           | AC    | IMP-02.8                  | later  | —       | —                                                |
 | CH-09.11 | Phase 1: Document remaining coverage after the first pass and define the follow-on                                          | AC    | CH-09.7                   | later  | —       | —                                                |
-| CH-09.12 | Rescope the Appium initiative for the simplified app: Android now, revisit iOS after coverage                               | AC    | —                         | doing  | —       | Rescope Appium initiative for the simplified app |
-| CH-09.13 | Implement Android coverage for the simplified app                                                                           | AC    | CH-09.12                  | later  | —       | —                                                |
+| CH-09.12 | Rescope the Appium initiative for the simplified app: Android now, revisit iOS after coverage                               | AC    | —                         | done   | —       | Rescope Appium initiative for the simplified app |
+| CH-09.13 | Implement Android coverage for the simplified app                                                                           | AC    | CH-09.12                  | doing  | —       | Implement Android coverage for the simplified app |
 | CH-09.14 | Decide whether to reopen iOS coverage after the Android coverage is in place                                                | AC    | CH-09.13                  | later  | —       | —                                                |
 
 ## Status & Next Action
 
 **Status:** Open — revived in Now on 2026-11-25; Android is the current implementation scope for the simplified app, with iOS retained in the overall initiative for a later decision.
 
-**Next action (Phase 1):** Rescope the Appium initiative for Android work on the simplified app (CH-09.12); revisit iOS after Android coverage.
+**Next action (Phase 1):** Implement Android coverage for the simplified app (CH-09.13), targeting around 10 tests; revisit iOS after Android coverage.
 
 **Next action (Phase 2, later):**
 
