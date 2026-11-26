@@ -4,14 +4,14 @@ tag: Frontend automation
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-25
-pillars: [P4, P5, P8]
+updated: 2026-11-26
+pillars: [P4, P5, P8, P9]
 focus: [automation]
-jd: [JD-05, JD-06, JD-09]
+jd: [JD-05, JD-06, JD-07, JD-09]
 jira: []
 outcome:
 goals: []
-links: [CH-13, IMP-06]
+links: [CH-13, IMP-03, IMP-06, IMP-21]
 people: []
 ---
 
@@ -32,10 +32,12 @@ How do we adapt `pico.frontend` automation to the new architecture, retaining us
 - Which current tests cover retained journeys, and which should stay, change or retire?
 - What data and Exerp API access does each retained test need?
 - Who will own and run the resulting automation?
+- Could experimental AI-assisted checks cover brochure content's look and feel, routing and responsiveness as content changes?
+- From [IMP-06 Coverage baseline](../improvements/06-qa-knowledge-and-coverage-baseline.md), assess existing Playwright frontend agent quality and whether accessibility checks can be automated. Separately, consider whether page slowness from [IMP-03 Load testing](../improvements/03-front-end-load-and-performance-testing.md) is relevant; responsive layout is not a performance test and the wider load programme remains parked.
 
 ## Initial Position
 
-Explore the repository and inventory the tests first. Use the findings and confirmed architecture to decide the end-state coverage and data approach before updating the tests.
+Explore the repository and inventory the tests first. Use the findings and confirmed architecture to decide the end-state coverage and data approach before updating the tests. In a call reported on 2026-11-26, AC and GL discussed experimenting with AI-driven brochure checks; evaluate the idea rather than assuming it is proven or implemented.
 
 ## Roadmap
 

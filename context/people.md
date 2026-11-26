@@ -12,20 +12,21 @@ Everyone in this repo is referred to by **alias (initials)** only. This table ma
 
 ## Leadership
 
-| Alias | Role                                  | Area        | Status  | Notes                                     |
-|-------|---------------------------------------|-------------|---------|-------------------------------------------|
-| CEO   | Chief Executive Officer               | Exec        | Current | Role only                                 |
-| COO   | Chief Operating Officer               | Exec        | Current | Role only                                 |
-| CTTO  | CTTO                                  | Exec        | Current | Role only; GL's manager; recorded as "CTO" in entries before 2026-10-23 |
-| CIO   | Chief Information Officer             | Exec        | Current | Role only (role per AC, 2026-10-16)       |
-| UKMD  | UK Managing Director                  | Exec        | Current | Role only; joined the tech leadership Foundry workshop (2026-11-01) |
-| GL    | Group Software Engineering Director   | Engineering | Current | AC's manager; "director level" in agents  |
-| GH    | Head of Software Engineering          | Engineering | Current |                                           |
-| DJ    | Head of Delivery                      | Delivery    | Current |                                           |
-| JW    | Head of Product                       | Product     | Left    | Product function left 2026-09             |
-| LK    | Finance Manager                       | Finance     | Current | Placeholder alias (surname not recorded); named by AC 2026-11-20 |
-| CG    | Business Development Coordinator      | Business Development | Current | Alias per AC, 2026-11-20 |
-| KF    | Head of Corporate Partnerships        | Corporate Partnerships | Current | Alias per AC, 2026-11-20 |
+| Alias   | Role                                    | Area                   | Status    | Notes                                                                   |
+| ------- | --------------------------------------- | ---------------------- | --------- | ----------------------------------------------------------------------- |
+| CEO     | Chief Executive Officer                 | Exec                   | Current   | Role only                                                               |
+| COO     | Chief Operating Officer                 | Exec                   | Current   | Role only                                                               |
+| CTTO    | CTTO                                    | Exec                   | Current   | Role only; GL's manager; recorded as "CTO" in entries before 2026-10-23 |
+| CIO     | Chief Information Officer               | Exec                   | Current   | Role only (role per AC, 2026-10-16)                                     |
+| UKMD    | UK Managing Director                    | Exec                   | Current   | Role only; joined the tech leadership Foundry workshop (2026-11-01)     |
+| GL      | Group Software Engineering Director     | Engineering            | Current   | AC's manager; "director level" in agents                                |
+| GH      | Head of Software Engineering            | Engineering            | Current   |                                                                         |
+| DJ      | Head of Delivery                        | Delivery               | Current   |                                                                         |
+| LC      | Project Manager                         | Exerp migration        | Current   | Leads the Exerp migration project                                       |
+| JW      | Head of Product                         | Product                | Left      | Product function left 2026-09                                           |
+| LK      | Finance Manager                         | Finance                | Current   | Placeholder alias (surname not recorded); named by AC 2026-11-20        |
+| CG      | Business Development Coordinator        | Business Development   | Current   | Alias per AC, 2026-11-20                                                |
+| KF      | Head of Corporate Partnerships          | Corporate Partnerships | Current   | Alias per AC, 2026-11-20                                                |
 
 ## QA & Test Engineering
 

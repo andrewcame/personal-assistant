@@ -4,14 +4,14 @@ tag: 2027 transition
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-25
+updated: 2026-11-26
 pillars: [P1, P6]
 focus: [people, ownership]
 jd: []
 jira: []
 outcome:
 goals: []
-links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, IMP-20, CH-09, CH-14]
+links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, IMP-20, IMP-21, CH-09, CH-14]
 people: []
 ---
 
@@ -61,6 +61,10 @@ people: []
 ## Outcome
 
 _Fill when resolved or closed: where the result landed (achievement or team evidence) and set `outcome:` above (achievement | evidence | both | none)._
+
+## 2026-11-26 Update — migration QA support
+
+- GL suggested AC meet LC, the project manager leading the migration, to offer QA help and establish where the team can support. Scope remains to be agreed; [IMP-21 Exerp migration QA](../improvements/21-exerp-migration-qa-support.md) carries the outreach and follow-up.
 
 ## 2026-11-25 Update — peak and revised transition
 

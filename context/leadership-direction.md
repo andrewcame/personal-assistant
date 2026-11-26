@@ -10,7 +10,7 @@ The idea-validator agent should load this file alongside the job spec and the [h
 
 Durable direction distilled from all entries, including [archived ones](archive/leadership-direction-2026-q3.md). Dates point to the source entries.
 
-- **2027 direction (preview, not confirmed)** — web and app technology moves to a third party; the team pivots to building agentic workflows for other areas of the business; for the rest of 2026, leave things in a good place. The team is not expected to manage any of the systems; the open question is what of our ecosystem remains. (2026-11-10)
+- **2027 direction (preview, not confirmed)** — web and app technology moves to a third party; the team pivots to building agentic workflows for other areas of the business. The earlier expectation that the team would manage none of the systems is uncertain: retained frontend scope and ownership remain provisional. Protect peak and migrate safely while preparing for the next direction. (2026-11-10, AC update 2026-11-25, GL discussion reported 2026-11-26)
 - **Business pillars: Grow, Simplify, Improve** — Grow means more gyms and members (US organic and franchise, Switzerland after the latest acquisition; smaller, varied formats; older franchise markets deprioritised). Simplify and Improve sit with the CTTO, who is AI-led and speed-focused; the COO wants lean cost and a strong growth story. Cross-department communication supports the "no product" decision. (2026-10-21)
 - **2027 direction (provisional; partly superseded 2026-11-10)** — finish the sunset tail (tech debt), roll out to other brands (assumed), grow organically mainly in the US, and use Microsoft Foundry for agentic workflows and automation across PureGym once capacity frees up. Mostly assumed, not announced. (2026-11-02)
 - **Microsite sunset is the gating priority** — the CTTO (recorded as CTO in earlier entries) expects account and bookings microsites to be gone by end of 2026 (team forecast: March 2027), and it is the standing answer to resourcing, promotion, and investment questions. (2026-09-11, 2026-09-30)
@@ -54,6 +54,15 @@ The leadership signal behind these tests is that QA should help PureGym move qui
 
 ## Entries
 
+### Reported 2026-11-26 — migration QA and a shared agentic QA approach
+
+- **Date** — reported 2026-11-26; call date not specified.
+- **Source** — AC's account of a call with GL (Group Software Engineering Director).
+- **Theme** — GL suggested AC meet LC, who leads the Exerp migration project, to offer QA help and establish where the team could contribute. UAT coordination, checks and an automation framework are possibilities, not agreed scope.
+- **Theme** — AC and GL discussed experimental AI-driven checks of brochure content's look and feel, routing and responsiveness as content changes.
+- **Theme** — For agentic business workflows, validate outcomes, user experience and hallucinations; explore a shared QA harness and alignment across teams. MP partnering with Finance is a possible application of his payments experience, not an agreed assignment.
+- **Implication** — [IMP-21 Exerp migration QA](../improvements/21-exerp-migration-qa-support.md) carries outreach and scoping; [CH-14 Frontend automation](../challenges/14-frontend-automation-new-architecture.md) covers the brochure idea; [IMP-19 Agentic QA](../improvements/19-qa-in-agentic-business-workflows.md) covers testing agentic workflows.
+
 ### 2026-11-10 — 2027 direction preview: web and app tech to a third party; team pivots to agentic workflows
 
 - **Date** — 2026-11-10
@@ -65,6 +74,8 @@ The leadership signal behind these tests is that QA should help PureGym move qui
 - **Implication** — Agentic-workflow capability (IMP-05 Assistant) moves to Next so it is ready for 2027.
 - **Supersedes:** 2026-11-02 items 1 and 4 in part (sunset tail and spare-capacity framing).
 - **My read** — Whatever the final direction, the team will not manage any of the systems. The decision is not "what do we look after" but "what of our ecosystem remains".
+
+_This ownership expectation is uncertain following AC's 2026-11-25 update: frontend support may continue; scope and ownership remain unconfirmed._
 
 ### 2026-11-02 — 2027 direction taking shape: sunset tail, other brands, US growth, Foundry-led agentic automation
 
