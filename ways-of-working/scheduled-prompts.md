@@ -34,7 +34,8 @@ Common opening, used by all three:
 >    - **Suggested top 3** for the week, anchored on Now, each tied to a challenge or improvement ID and an open To Do card (name the card).
 >    - **Needs attention and Focus**, from `python scripts/report.py --week` (compact text; do not open the HTML or JSON): challenges/improvements with no to-do, and open to-dos by challenge/improvement. For steps owned by others and which tasks are not yet on Notion, use `python scripts/report.py --tasks`.
 >    - **Dated items this week** (the UPCOMING lines of the same output).
->    - Stale Now records; cards that look stuck (in To Do more than 14 days; Backlog cards are not counted).
+>    - Stale Now records; cards that look stuck (in To Do more than 14 days; Backlog cards are not counted; WAITING and BLOCKED cards are never counted as stuck).
+>    - Waiting and blocked: the WAITING and BLOCKED lines of `python scripts/report.py --week`, each with its reason and whether it needs a chase (WAITING, 7+ days quiet) or an escalation (BLOCKED, 3+ days quiet).
 >    - Every ID, step or card you cite must come from a Notion card or a repo roadmap row. Name the source in brackets, e.g. `(card: "…")` or `(roadmap IMP-02.4, DA)`.
 >    - At most one question for AC.
 > 4. Apply Done-card changes via Flow 6 (AC's own Notion move is the approval). Propose any other `state/now.md` change (Upcoming, narrative focus) and do not write it until AC confirms. Do not commit.
@@ -47,7 +48,7 @@ Common opening, used by all three:
 >
 > 1. Run the notion-sync skill in **light** mode (.github/skills/notion-sync/SKILL.md, "Run Modes"): refresh reports/notion-snapshot.json, apply Done reconciliation (Flow 6) to any card that moved to Done since the last snapshot, then rebuild both dashboards (`python scripts/report.py`, `python scripts/people_report.py`). If context/notion-boards.md has no board links, say so and skip.
 > 2. Compare to Monday using evidence only: To Do cards now Done (snapshot), `git log --since="3 days ago" --name-only` (with `-c safe.directory=*`), and roadmap steps that changed. Use `python scripts/report.py --week` for the current Focus and Needs attention and `--tasks` for steps owned by others (do not open the HTML or JSON).
-> 3. Reply with: progress per challenge/improvement that had open to-dos (moved / not yet / blocked), steps owned by others that need a chase, new items under Needs attention, ideas awaiting triage (count), and at most two questions. Every ID, step or card you cite must come from a Notion card or a repo roadmap row; name the source in brackets, e.g. `(card: "…")` or `(roadmap IMP-02.4, DA)`.
+> 3. Reply with: progress per challenge/improvement that had open to-dos (moved / not yet / blocked), steps owned by others and WAITING or BLOCKED cards that need a chase or escalation, new items under Needs attention, ideas awaiting triage (count), and at most two questions. Every ID, step or card you cite must come from a Notion card or a repo roadmap row; name the source in brackets, e.g. `(card: "…")` or `(roadmap IMP-02.4, DA)`.
 > 4. Apply Done-card changes via Flow 6 (AC's own Notion move is the approval). Offer to capture any other updates AC replies with. Do not write anything else or commit unless AC asks and confirms.
 
 ## Friday: weekly report

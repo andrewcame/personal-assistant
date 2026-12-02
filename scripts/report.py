@@ -199,6 +199,33 @@ def notion_snapshot() -> dict | None:
         return None
 
 
+FLAGS = ("WAITING", "BLOCKED")
+FLAG_STALE_DAYS = {"WAITING": 7, "BLOCKED": 3}
+
+
+def card_flag(card: dict) -> str | None:
+    """WAITING or BLOCKED, from the card's Record values (or a snapshot 'flag' field)."""
+    for value in card.get("records", []):
+        if value in FLAGS:
+            return value
+    return card.get("flag") if card.get("flag") in FLAGS else None
+
+
+def waiting_list(snap: dict | None) -> list[dict]:
+    """Open flagged cards with their reason and how long since they were edited."""
+    out = []
+    for card in (snap or {}).get("cards", []):
+        flag = card_flag(card)
+        if not flag or card.get("status") == "Done":
+            continue
+        ids = [record_id(v) for v in card.get("records", []) if v not in FLAGS]
+        days = age(card.get("edited"))
+        out.append({"id": ids[0] if ids else "", "title": card["title"], "flag": flag,
+                    "reason": card.get("reason") or "(no reason in description)", "days": days,
+                    "stale": days is not None and days >= FLAG_STALE_DAYS[flag], "url": card.get("url")})
+    return out
+
+
 def norm(title: str) -> str:
     return re.sub(r"\s+", " ", title or "").strip().lower()
 
@@ -262,7 +289,7 @@ def this_week(recs: list[dict], snap: dict | None) -> dict:
                 no_todo.append({"id": c["id"], "title": c["title"], "issue": f"Card is Done but step {t['id']} is not: {t['task']}"})
         if not c["nextStep"] and first_up:
             c["nextStep"] = next((s for s in first_up if s["status"] == "doing"), first_up[0])
-        tasks = [x for x in cards if x.get("status") in ("To Do", "Do Now")]
+        tasks = [x for x in cards if x.get("status") in ("To Do", "Do Now") and not card_flag(x)]
         # Plan status follows the Notion card: To Do = In progress, Backlog = Open, no card = Not started.
         c["taskState"] = "In progress" if tasks else ("Open" if cards else "Not started")
         if tasks:
@@ -278,7 +305,7 @@ def this_week(recs: list[dict], snap: dict | None) -> dict:
             no_todo.append({"id": c["id"], "title": c["title"], "issue": f"Needs a {card_word}: {s['step']} ({s['id']}, {s['owner']})"})
         else:
             no_todo.append({"id": c["id"], "title": c["title"], "issue": f"No {card_word} and no next step on the roadmap"})
-    return {"focus": focus, "noTodo": no_todo}
+    return {"focus": focus, "noTodo": no_todo, "waiting": waiting_list(snap)}
 
 
 def build() -> dict:
@@ -320,6 +347,10 @@ def main(argv: list[str]) -> int:
             print(f"FOCUS {f['ref']}: " + "; ".join(f"[{t['status']}] {t['title']}" for t in f["tasks"]))
         for n in w["noTodo"]:
             print(f"NO-TODO {n['id']} {n['title']}: {n['issue']}")
+        for w_ in w["waiting"]:
+            since = f"last edit {w_['days']} days ago" if w_["days"] is not None else "last edit unknown"
+            act = (" - CHASE" if w_["flag"] == "WAITING" else " - ESCALATE") if w_["stale"] else ""
+            print(f"{w_['flag']} {w_['id'] or 'no record'} {w_['title']}: {w_['reason']} ({since}){act}")
         for e in data["now"]["upcoming"]:
             print(f"UPCOMING {e['ref'] or 'General'}: {e['text']}")
         return 0
