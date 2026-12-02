@@ -4,7 +4,7 @@ tag: Objectives & reviews
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-16
+updated: 2026-11-27
 pillars: [P1]
 focus: [people]
 jd: [JD-01, JD-03]
@@ -88,26 +88,30 @@ people: [TMW, DA, MP, KB, JS, JFG, GL]
 - AC confirmed the calibration prep deadline (11 Nov) was met; card "Generate calibration prep in chat and fill the People template" moved to Done. IMP-08.4 marked done.
 - The calibration session itself is next week (date to confirm), not 11 Nov as previously recorded. IMP-08.5 promoted to doing and card "Attend the calibration session" created. No achievement logged for the profile and submission work; it is progress on this record, not an outcome.
 
+### 2026-11-27
+
+- Cards "Attend the calibration session" and "Update my own objectives ahead of my EOY" found Done. IMP-08.5 and IMP-08.10 marked done. AC attended the calibration session on 2026-11-18 and represented the team; achievement logged. Card "Book in EOY reviews for team" is Done (booking complete; AC still needs to prep for the calls). IMP-08.6 promoted to doing with card "Deliver end-of-year reviews for the team" (due 2026-12-14): review calls are w/c 2026-12-14, not next week.
+
 ## Roadmap
 
-| ID       | Step                                                               | Owner | Depends on | Status | Card                                                           |
-|----------|--------------------------------------------------------------------|-------|------------|--------|----------------------------------------------------------------|
-| IMP-08.1 | Book objectives meeting with GL                                    | AC    | —          | done   | —                                                              |
-| IMP-08.2 | Hold objectives calls with the team (w/c 2026-11-02)               | AC    | —          | done   | —                                                              |
-| IMP-08.3 | Record objectives and evidence in team profiles                    | AC    | IMP-08.2   | done   | —                                                              |
-| IMP-08.4 | Run calibration prep in chat; fill People template (by 2026-11-09) | AC    | IMP-08.3   | done   | Generate calibration prep in chat and fill the People template |
-| IMP-08.5 | Attend the calibration session (Wed 2026-11-18)                    | AC    | IMP-08.4   | doing  | Attend the calibration session                                 |
-| IMP-08.6 | Deliver end-of-year reviews (by 2027-01-15)                        | AC    | IMP-08.5   | later  | —                                                              |
-| IMP-08.7 | Close open JFG calibration evidence questions                      | AC    | —          | done   | —                                                              |
-| IMP-08.8 | Monitor JS and TMW sending How/What/Learning data                 | AC    | —          | done   | Monitor JS and TMW sending me How/What/Learning data           |
-| IMP-08.9 | Add my view of development areas to team profiles (by 2026-11-10) | AC    | —          | done   | Add my view of development areas to all six team profiles      |
-| IMP-08.10 | Update my own objectives ahead of my EOY                          | AC    | —          | doing  | Update my own objectives ahead of my EOY                       |
+| ID        | Step                                                               | Owner | Depends on | Status | Card                                                           |
+|-----------|--------------------------------------------------------------------|-------|------------|--------|----------------------------------------------------------------|
+| IMP-08.1  | Book objectives meeting with GL                                    | AC    | —          | done   | —                                                              |
+| IMP-08.2  | Hold objectives calls with the team (w/c 2026-11-02)               | AC    | —          | done   | —                                                              |
+| IMP-08.3  | Record objectives and evidence in team profiles                    | AC    | IMP-08.2   | done   | —                                                              |
+| IMP-08.4  | Run calibration prep in chat; fill People template (by 2026-11-09) | AC    | IMP-08.3   | done   | Generate calibration prep in chat and fill the People template |
+| IMP-08.5  | Attend the calibration session (Wed 2026-11-18)                    | AC    | IMP-08.4   | done   | Attend the calibration session                                 |
+| IMP-08.6  | Deliver end-of-year reviews (calls w/c 2026-12-14; by 2027-01-15)  | AC    | IMP-08.5   | doing  | Deliver end-of-year reviews for the team                       |
+| IMP-08.7  | Close open JFG calibration evidence questions                      | AC    | —          | done   | —                                                              |
+| IMP-08.8  | Monitor JS and TMW sending How/What/Learning data                  | AC    | —          | done   | Monitor JS and TMW sending me How/What/Learning data           |
+| IMP-08.9  | Add my view of development areas to team profiles (by 2026-11-10)  | AC    | —          | done   | Add my view of development areas to all six team profiles      |
+| IMP-08.10 | Update my own objectives ahead of my EOY                           | AC    | —          | done   | Update my own objectives ahead of my EOY                       |
 
 ## Status & Next Action
 
 **Status:** In progress
 
-**Next action:** All submissions and AC's manager view are in; run calibration-prep using the objectives, comments and evidence in team profiles under the [people-records standard](../team/README.md#writing-standard). Flag any missing submissions rather than filling gaps by inference. Ratings and sensitive fields go straight into the People template, never here.
+**Next action:** Calibration is done. Prepare for the end-of-year review calls (w/c 2026-12-14; reviews due by 2027-01-15) from the objectives, comments and evidence in team profiles under the [people-records standard](../team/README.md#writing-standard). Flag any missing submissions rather than filling gaps by inference. Ratings and sensitive fields go straight into the People template, never here.
 
 ## Outcome
 

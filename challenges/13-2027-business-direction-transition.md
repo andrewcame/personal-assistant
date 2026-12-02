@@ -4,7 +4,7 @@ tag: 2027 transition
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-26
+updated: 2026-11-27
 pillars: [P1, P6]
 focus: [people, ownership]
 jd: []
@@ -42,21 +42,25 @@ people: []
 - Log outcomes and evidence carefully as records close or reach a checkpoint; EOY reviews are due by 2027-01-15.
 - Decisions taken on 2026-11-10: IMP-10 BrowserStack explores a monthly rolling plan; IMP-11 Backend tests is not started and moves to Later; IMP-02 Member data sees the Portal member creation initiative out; CH-09 Mobile coverage has not really started and moves to Later.
 
+### 2026-11-27
+
+- AC: confirming the handover timeline and who leads it (CH-13.3) is not needed in the new world; step dropped and its card removed. CH-13.4 promoted to doing with card "Confirm the QA team's 2027 remit and my role".
+
 ## Roadmap
 
-| ID      | Step                                                                                      | Owner | Depends on                | Status | Ticket | Card                                                       |
-|---------|-------------------------------------------------------------------------------------------|-------|---------------------------|--------|--------|------------------------------------------------------------|
-| CH-13.1 | Triage live challenges and improvements: finish, leave in a good place, or park           | AC    | —                         | done   | —      | Triage challenges and improvements for the 2027 transition |
-| CH-13.2 | Find out what of our ecosystem remains (test packs, pipelines, environments, tools, docs) | AC    | —                         | done   | —      | Find out what of our ecosystem remains                     |
-| CH-13.3 | Confirm the handover timeline and who leads it on each side                               | AC    | CH-13.2                   | doing  | —      | Confirm the handover timeline and who leads it on each side |
-| CH-13.4 | Confirm the QA team's 2027 remit and AC's role                                            | AC    | —                         | later  | —      | —                                                          |
-| CH-13.5 | Re-plan the horizons and driving theme for 2027 once the direction is confirmed           | AC    | CH-13.2, CH-13.3, CH-13.4 | later  | —      | —                                                          |
+| ID      | Step                                                                                      | Owner | Depends on                | Status  | Ticket | Card                                                        |
+|---------|-------------------------------------------------------------------------------------------|-------|---------------------------|---------|--------|-------------------------------------------------------------|
+| CH-13.1 | Triage live challenges and improvements: finish, leave in a good place, or park           | AC    | —                         | done    | —      | Triage challenges and improvements for the 2027 transition  |
+| CH-13.2 | Find out what of our ecosystem remains (test packs, pipelines, environments, tools, docs) | AC    | —                         | done    | —      | Find out what of our ecosystem remains                      |
+| CH-13.3 | Confirm the handover timeline and who leads it on each side                               | AC    | CH-13.2                   | dropped | —      | Confirm the handover timeline and who leads it on each side |
+| CH-13.4 | Confirm the QA team's 2027 remit and AC's role                                            | AC    | —                         | doing   | —      | Confirm the QA team's 2027 remit and my role                |
+| CH-13.5 | Re-plan the horizons and driving theme for 2027 once the direction is confirmed           | AC    | CH-13.2, CH-13.3, CH-13.4 | later   | —      | —                                                           |
 
 ## Status & Next Action
 
 **Status:** Open — migration timing, retained frontend scope, support ownership and handover remain to confirm; see the 2026-11-25 update.
 
-**Next action:** Confirm the handover timeline and who leads it on each side (CH-13.3).
+**Next action:** Confirm the QA team's 2027 remit and AC's role (CH-13.4).
 
 ## Outcome
 
