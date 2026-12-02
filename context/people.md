@@ -80,3 +80,7 @@ Everyone in this repo is referred to by **alias (initials)** only. This table ma
 | Alias | Role                                  | Organisation         | Status  | Notes                                       |
 |-------|---------------------------------------|----------------------|---------|---------------------------------------------|
 | JB    | Contract Engineer / AI lead (architect) | Dootrix            | Current | Software Factory engagement                 |
+
+## Alias notes (moved from learnings, 2026-12-02)
+
+- Older notes and review examples use first names that map to other aliases: "Jamie" is JFG; "Josh" is JBe, not JB (JB is the Dootrix contractor).

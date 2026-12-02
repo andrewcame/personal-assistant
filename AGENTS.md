@@ -102,9 +102,13 @@ Applies to every task, whatever the prompt says. Full guide: [`ways-of-working/m
 - **One task per chat.** If a chat has drifted onto a new, unrelated task, suggest a fresh one.
 - **Batch** related captures into one pass and one checks run.
 
+## Chat Style
+
+In chat, name each record, roadmap step and Notion card with its title as well as its ID (e.g. IMP-08 Objectives & reviews; IMP-08.6 Deliver end-of-year reviews), never a bare ID. Ask questions during the run or in local chat, not inside the final report. "C&I" means challenges and improvements (CH- and IMP- records).
+
 ## Checks
 
-After any write, run `python scripts/check.py all` (or ask AC to) and fix errors before proposing a commit.
+After any write, run `python scripts/check.py all` (or ask AC to) and fix errors before proposing a commit. Helper scripts are standard-library Python, not PowerShell, so they run from Cowork as well as locally.
 
 ## Learning Loop
 

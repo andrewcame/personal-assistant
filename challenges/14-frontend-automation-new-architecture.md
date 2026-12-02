@@ -4,7 +4,7 @@ tag: Frontend automation
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-26
+updated: 2026-12-02
 pillars: [P4, P5, P8, P9]
 focus: [automation]
 jd: [JD-05, JD-06, JD-07, JD-09]
@@ -42,16 +42,16 @@ Explore the repository and inventory the tests first. Use the findings and confi
 ## Roadmap
 
 | ID      | Step                                                               | Owner | Depends on | Status | Ticket | Card                                                 |
-|---------|--------------------------------------------------------------------|-------|------------|--------|--------|------------------------------------------------------|
+| ------- | ------------------------------------------------------------------ | ----- | ---------- | ------ | ------ | ---------------------------------------------------- |
 | CH-14.1 | Explore pico.frontend tests relevant to the new architecture       | AC    | —          | doing  | —      | Explore pico.frontend tests for the new architecture |
 | CH-14.2 | Decide which tests stay, change or retire and how they obtain data | AC    | CH-14.1    | later  | —      | —                                                    |
 | CH-14.3 | Update and verify retained tests for the confirmed architecture    | AC    | CH-14.2    | later  | —      | —                                                    |
 
 ## Status & Next Action
 
-**Status:** Open — architecture and future ownership remain provisional.
+**Status:** Open — exploring the pico.frontend tests has started (CH-14.1 doing); architecture and future ownership remain provisional.
 
-**Next action:** Explore the `pico.frontend` repository and identify the existing tests in scope.
+**Next action:** Finish exploring the `pico.frontend` repository and list the existing tests in scope (CH-14.1).
 
 ## Outcome
 

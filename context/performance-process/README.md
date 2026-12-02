@@ -14,3 +14,7 @@ Everything about how PureGym runs performance management, in one place: HR's sou
 Read the summaries, not the PDFs; open a PDF only to check a detail. Process only lives here: no ratings, matrix positions, or details of PDP/PIP for individuals ([writing standard](../../team/README.md#writing-standard)).
 
 Not here, on purpose: the role frameworks for the QA team ([qa-banding](../qa-banding/README.md), [team-roles](../team-roles/README.md)) are about level expectations rather than the HR process, so they stay in `context/`.
+
+## Notation (moved from learnings, 2026-12-02)
+
+- Write matrix positions as "WHAT x / HOW y", never "3-2". The two People PDFs use opposite orders.

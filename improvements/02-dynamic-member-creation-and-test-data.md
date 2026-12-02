@@ -4,7 +4,7 @@ tag: Member data
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-10
+updated: 2026-12-02
 pillars: [P5]
 focus: [automation]
 jd: [JD-06]
@@ -71,6 +71,10 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 
 - The Portal member creation initiative is active, so AC will **see it out** (IMP-02.8). The wider test-data architecture steps (IMP-02.5 to IMP-02.7) stay in Later, parked until CH-13 shows what of our ecosystem remains.
 
+### 2026-12-02
+
+- AC: the last Portal member-creation ticket is an observe step owned by DA, not an AC task. Added IMP-02.9 as the first-up step (doing, owner DA); its Notion card is "Monitor DA delivering last Portal member-creation ticket" in To Do.
+
 ## Proposed Direction
 
 _Proposal for engineering discussion, not an architectural decision._
@@ -79,24 +83,29 @@ _Proposal for engineering discussion, not an architectural decision._
 - Separate requirements for fresh, fully usable member creation from this initial scope and retain the payments/Exerp dependency explicitly.
 - Take the requirements to the Backend Chapter to shape and test the technical direction before submitting or committing to an implementation approach.
 
+### 2026-11-27
+
+- AC: DA is on the last ticket of Portal member creation (per the comments on the card), nearing completion; IMP-02 stays in Now. Card "Monitor DA working on member creation initiative" is Done; AC then asked for IMP-02.8 to be marked done: the initiative is on its last ticket and the monitoring card is closed. IMP-02.8 marked done. No first-up step remains (IMP-02.5 to IMP-02.7 are parked pending CH-13); close-out (outcome: achievement, evidence, both or none) to be decided once DA delivers the last ticket.
+
 ## Roadmap
 
-| ID       | Step                                                               | Owner | Depends on        | Status | Card                                             |
-|----------|--------------------------------------------------------------------|-------|-------------------|--------|--------------------------------------------------|
-| IMP-02.1 | Agree Tech Challenges Board route for member creation              | AC    | —                 | done   | —                                                |
-| IMP-02.2 | Clarify scope and limits in Pico architecture discovery            | AC    | —                 | done   | —                                                |
-| IMP-02.3 | Scope Portal Web MVP as a Jira initiative                          | AC    | IMP-02.2          | done   | —                                                |
-| IMP-02.4 | Draft lookup, state-sourcing and disposable-state requirements     | DA    | IMP-02.2          | done   | —                                                |
-| IMP-02.5 | Shape requirements with the Backend Chapter                        | AC    | IMP-02.4          | later  | —                                                |
-| IMP-02.6 | Propose architecture through the Tech Challenges Board             | AC    | IMP-02.5, CH-10.7 | later  | —                                                |
-| IMP-02.7 | Agree cross-team test data strategy beyond Portal MVP              | AC    | IMP-02.6          | later  | —                                                |
-| IMP-02.8 | Monitor DA delivering Portal member creation (1 of 5 tickets done) | DA    | IMP-02.4          | doing  | Monitor DA working on member creation initiative |
+| ID       | Step                                                                                    | Owner | Depends on        | Status | Card                                                     |
+| -------- | --------------------------------------------------------------------------------------- | ----- | ----------------- | ------ | -------------------------------------------------------- |
+| IMP-02.1 | Agree Tech Challenges Board route for member creation                                   | AC    | —                 | done   | —                                                        |
+| IMP-02.2 | Clarify scope and limits in Pico architecture discovery                                 | AC    | —                 | done   | —                                                        |
+| IMP-02.3 | Scope Portal Web MVP as a Jira initiative                                               | AC    | IMP-02.2          | done   | —                                                        |
+| IMP-02.4 | Draft lookup, state-sourcing and disposable-state requirements                          | DA    | IMP-02.2          | done   | —                                                        |
+| IMP-02.5 | Shape requirements with the Backend Chapter                                             | AC    | IMP-02.4          | later  | —                                                        |
+| IMP-02.6 | Propose architecture through the Tech Challenges Board                                  | AC    | IMP-02.5, CH-10.7 | later  | —                                                        |
+| IMP-02.7 | Agree cross-team test data strategy beyond Portal MVP                                   | AC    | IMP-02.6          | later  | —                                                        |
+| IMP-02.8 | Monitor DA delivering Portal member creation (last ticket)                              | DA    | IMP-02.4          | done   | Monitor DA working on member creation initiative         |
+| IMP-02.9 | Observe DA delivering the last Portal member-creation ticket (monitored, not AC's task) | DA    | —                 | doing  | Monitor DA delivering last Portal member-creation ticket |
 
 ## Status & Next Action
 
 **Status:** In progress — Portal member creation is delivered as a Jira initiative (brief: [Dynamic Member Creation & Lookup For Portal Automation](../context/jira-initiatives/01-portal-dynamic-member-creation.md); earlier ID INI-01). This record keeps the wider test-data architecture direction; the Jira initiative holds the scoped Web MVP.
 
-**Next action:** Monitor DA delivering Portal member creation (1 of 5 tickets done; Notion card "Monitor DA working on member creation initiative") and see it out. The wider steps (IMP-02.5 to IMP-02.7) are parked pending CH-13 (2027 transition); when the Jira initiative completes, decide with CH-13 whether IMP-02 closes.
+**Next action:** Observe DA delivering the last Portal member-creation ticket (IMP-02.9) and see it out. The wider steps (IMP-02.5 to IMP-02.7) are parked pending CH-13 (2027 transition); when the Jira initiative completes, decide with CH-13 whether IMP-02 closes.
 
 ## Outcome
 

@@ -14,27 +14,16 @@ Scopes: `all` · `capture` · `people` · `reviews` · `planning` · `format` ·
 ## Active Learnings
 
 - 2026-11-25 · planning · Treat the proposed repo split as reducing cognitive load and streamlining workflows, not as a sensitivity measure. · AC clarified the intent.
-- 2026-10-14 · git · Never commit without AC's explicit OK; show the changes first. · AC reviews everything before it lands.
-- 2026-10-14 · git · Commit straight to `main`; AC pushes to GitHub himself. · Single-owner repo; sandbox can't reach GitHub.
-- 2026-10-14 · format · Keep markdown tables column-aligned and preserve CRLF line endings. · AC reads the files directly in VS Code.
-- 2026-10-14 · format · Helper scripts are standard-library Python, not PowerShell. · They must run from Cowork as well as locally.
-- 2026-10-14 · people · "Jamie" in older notes and review examples is JFG; "Josh" is JBe, not JB (JB is the Dootrix contractor). · Alias clashes.
-- 2026-10-14 · reviews · Write matrix positions as "WHAT x / HOW y" — never "3-2". · The two People PDFs use opposite orders.
-- 2026-10-14 · reviews · Calibration ratings and sensitive fields are drafted in chat only, never saved. · Subject access request exposure.
 - 2026-10-14 · planning · 2026 goals are provisional; tag evidence to pillars and JD items regardless. · Proper goals start in 2027.
 - 2026-10-23 · planning · The Exerp Assistant is a test tool, not a backend service; don't list it as a backend coverage gap or treat its card as a backend duplicate. · AC correction.
 - 2026-10-26 · all · Cite a source for every ID in a brief (card or roadmap row). Apply Done-card changes to the repo directly and list them afterwards. · Briefs presented IDs that were not Notion cards as cards, and AC needs to see where each one comes from.
-- 2026-10-26 · notion · Only the `Admin` Record value means BAU. A card with no Record, or only Admin, is unmapped and ties to no CII. Cards owned by others are titled "Monitor X", not "Do X". · AC's rules for Notion-to-repo mapping.
 - ~~2026-10-26 · notion · To Do cards are for challenges (CH-) and improvements (IMP-) only, never initiatives (INI-); an initiative's tasks go against its parent improvement.~~ Retired 2026-11-04: initiatives are no longer records; cards stay CH-/IMP- only (now in `context/notion-boards.md`).
-- 2026-10-26 · notion · The To Do board has Backlog, To Do and Done. Now steps go in To Do; Next and Later steps go in Backlog. · AC's board structure.
 - ~~2026-10-26 · notion · Don't create cards for Next or Later steps that have none; AC adds his own.~~ Superseded 2026-11-04 by the two-way card flow below.
 - 2026-11-04 · notion · Cards for a Later record are created when AC moves it to Next, not before; the agent creates the first card then. · AC confirmed.
 - 2026-11-04 · notion · Two-way card flow: the agent creates the record, proposes its roadmap, creates the first card (To Do for Now, Backlog for Next; Later records on promotion), then the next card when one is Done. A card AC adds tagged to a record is added to the roadmap as the next-up step. Notion and roadmaps must always align. · AC's rule.
 - 2026-11-04 · planning · Goals are created when AC asks Goal Builder for them, from the meatiest challenges and improvements or, better, the pillars they link to; not at close-out of a record. · AC's flow.
 - ~~2026-10-26 · planning · Initiatives have no roadmap; step dependencies point at the parent record's steps.~~ Retired 2026-11-04: no initiative records.
 - 2026-10-26 · notion · Every Now and Next to-do on a record exists as a Notion card, and card titles carry no internal step IDs (e.g. IMP-02.4). The step-to-card mapping is the roadmap's `Card` column (exact card title). · AC needs every task visible in Notion, and internal IDs are not for Notion.
-- 2026-10-23 · all · When mentioning a CH- or IMP- record, or a roadmap step such as IMP-02.3, always give its title too, not just the ID. · AC can't always remember what each one is and finds cross-referencing hard.
-- 2026-10-27 · all · "C&I" / "C&Is" in AC's messages means challenges and improvements (CH- and IMP- records), i.e. the same as CII. · AC's shorthand.
 - ~~2026-10-27 · planning · An initiative is listed in its parent C&I's horizons row, never its own row, and doesn't count toward the Now limit.~~ Retired 2026-11-04: no initiative records. The Now limit is now 8.
 - 2026-11-02 · all · When talking to AC, give the C&I's Notion tag (e.g. "IMP-02 Member data") with the ID, not just the ID or title. · AC doesn't recall them by ID.
 - 2026-11-02 · planning · Notion is the master for the next in-progress task. If an open card is tagged to a record but no roadmap step names it, add the step (next-up) to the roadmap; if a first-up step has no card, create it. · The repo roadmap is a plan; Notion shows what is actually being worked.
@@ -50,9 +39,19 @@ Scopes: `all` · `capture` · `people` · `reviews` · `planning` · `format` ·
 - 2026-11-06 · chat · When reporting to AC in chat, always give each IMP/CH record and each Notion card with its tag or name (e.g. IMP-08 Objectives & reviews), never a bare ID. · AC finds bare IDs hard to follow.
 - ~~2026-11-11 · reviews · Write Top 3 WHAT/HOW and review entries warmer and less mechanical than the other-lead examples in `context/performance-process/review-examples/calibration-top3-examples.md`, keeping the ticket IDs and outcomes. · AC finds those examples quite factual and wants his own voice.~~ Superseded 2026-11-16 by the learning below.
 - 2026-11-16 · reviews · AC's own wording in `context/performance-process/review-examples/ac-calibration-notes-2026.md` is the primary voice reference for Top 3 WHAT/HOW and improvement areas; the other lead's examples are for shape only. · AC supplied his own calibration notes as the template for his style.
+- 2026-11-27 · chat · Ask approvals and questions during the run or local chat (AskUserQuestion), never inside the final report, so AC's read is output only. For scheduled runs, put queued approvals in a short separate ask or a "Pending" block at the top, not a long list of questions. · AC finds reports mixed with questions a wall of text.
+- 2026-11-27 · chat · Every IMP/CH record, task, step and Notion card is named as well as numbered (e.g. IMP-08.6 Deliver end-of-year reviews), in chat and in reports. Reinforces the 2026-11-06 learning. · AC wants easy reading.
+- 2026-12-02 · planning · A roadmap step owned by someone else is an observe step: status `doing`, owner is the team member, card titled "Monitor X", not an AC task. · AC correction on IMP-02.9.
 
 ## Retired
 
 _Learnings consolidated into agent/skill files or superseded. Keep the line and say where it went._
 
--
+- 2026-12-02 · git (two lines: no commit without OK; commit on main) · covered by AGENTS rule 7 · retired.
+- 2026-12-02 · format (tables and CRLF) · covered by AGENTS rule 8 · retired.
+- 2026-12-02 · format (helper scripts are standard-library Python) · moved to AGENTS Checks.
+- 2026-12-02 · people (older first names map to other aliases) · moved to context/people.md.
+- 2026-12-02 · reviews (matrix notation WHAT x / HOW y) · moved to context/performance-process/README.md.
+- 2026-12-02 · reviews (calibration drafted in chat only) · covered by AGENTS rule 3 · retired.
+- 2026-12-02 · notion (Admin is the only BAU value; board columns) · covered by context/notion-boards.md · retired.
+- 2026-12-02 · all (name records with titles; C&I shorthand) · moved to AGENTS Chat Style · retired.

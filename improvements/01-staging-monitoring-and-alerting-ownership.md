@@ -4,7 +4,7 @@ tag: Staging SRE
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-25
+updated: 2026-12-02
 pillars: [P5]
 focus: [productivity]
 jd: [JD-06]
@@ -86,6 +86,10 @@ people: [JT]
 
 - Triaged as **leave in a good place** ([CH-13](../challenges/13-2027-business-direction-transition.md)): web and app technology is expected to move to a third party, so the goal is a documented routine and alert runbook that can be handed over. Added IMP-01.9.
 
+### 2026-12-02
+
+- Notion card "Scope Claude running the morning staging checks" found Done in the 2026-12-02 check (Flow 6). Roadmap IMP-01.6 marked done. IMP-01.7 (pilot Claude-run morning checks) is next; its card was created in To Do on 2026-12-02 after AC's OK.
+
 ## Proposed Daily First-Response Routine
 
 _Proposal based on the 2026-09-14 discovery guidance; validate ownership, escalation contacts, and permissions with DevEx/Platform before adopting it._
@@ -107,14 +111,14 @@ _Proposal based on the 2026-09-14 discovery guidance; validate ownership, escala
 ## Roadmap
 
 | ID       | Step                                                                              | Owner | Depends on | Status  | Card                                            |
-|----------|-----------------------------------------------------------------------------------|-------|------------|---------|-------------------------------------------------|
+| -------- | --------------------------------------------------------------------------------- | ----- | ---------- | ------- | ----------------------------------------------- |
 | IMP-01.1 | Offer to own staging first-response triage                                        | AC    | —          | done    | —                                               |
 | IMP-01.2 | Complete DevEx/Platform monitoring walkthrough                                    | AC    | —          | done    | —                                               |
 | IMP-01.3 | Run staging first-response checks manually                                        | AC    | IMP-01.2   | done    | —                                               |
 | IMP-01.4 | Confirm daily first-response routine with DevEx/Platform                          | AC    | IMP-01.2   | dropped | —                                               |
 | IMP-01.5 | Look into staging DLQ issues                                                      | AC    | —          | later   | —                                               |
-| IMP-01.6 | Scope Claude running the morning staging checks (what it reads, what stays human) | AC    | IMP-01.3   | doing   | Scope Claude running the morning staging checks |
-| IMP-01.7 | Pilot Claude-run morning checks; AC triages and fixes findings                    | AC    | IMP-01.6   | later   | —                                               |
+| IMP-01.6 | Scope Claude running the morning staging checks (what it reads, what stays human) | AC    | IMP-01.3   | done    | Scope Claude running the morning staging checks |
+| IMP-01.7 | Pilot Claude-run morning checks; AC triages and fixes findings                    | AC    | IMP-01.6   | next    | Pilot Claude-run morning staging checks         |
 | IMP-01.8 | Speak to PDEX about the staging environment to get control of it                  | AC    | —          | done    | Speak to PDEX about the staging environment     |
 | IMP-01.9 | Write up the daily staging routine and alert runbook so it can be handed over     | AC    | —          | later   | —                                               |
 
@@ -122,7 +126,7 @@ _Proposal based on the 2026-09-14 discovery guidance; validate ownership, escala
 
 **Status:** In progress — revived for peak on 2026-11-25.
 
-**Next action:** Resume automating the morning staging checks, starting with their scope and human triage boundary (IMP-01.6).
+**Next action:** Pilot Claude-run morning checks, AC triaging and fixing findings (IMP-01.7, AC's last task on this record; Notion card "Pilot Claude-run morning staging checks" is in To Do).
 
 _Superseded 2026-10-16:_ confirm the daily routine with DevEx/Platform first (not needed).
 

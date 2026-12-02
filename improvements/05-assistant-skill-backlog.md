@@ -4,7 +4,7 @@ tag: Assistant
 type: improvement
 status: in-progress
 horizon: next
-updated: 2026-11-25
+updated: 2026-12-02
 pillars: [P9]
 focus: [productivity]
 jd: [JD-07]
@@ -34,6 +34,10 @@ Identify and add only the skills that remove repeated procedural guidance withou
 ### 2026-11-25
 
 - AC proposed separate, streamlined work and people repositories with a thin shared harness for personal rules of engagement, wording, communications and report style. The purpose is reduced cognitive load, not sensitivity. Design is a later step; no split has been agreed or started.
+
+### 2026-12-02
+
+- AC: IMP-05 is about improving the assistant repo and its tooling, not agentic business workflows (those are IMP-19). Its next task is a reusable harness that can be used across all of AC's repos (IMP-05.12). This narrows the 2026-11-16 scope widening.
 
 ### 2026-11-16 (legacy review)
 
@@ -86,7 +90,7 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 ## Roadmap
 
 | ID        | Step                                                                   | Owner | Depends on | Status | Card                                                |
-|-----------|------------------------------------------------------------------------|-------|------------|--------|-----------------------------------------------------|
+| --------- | ---------------------------------------------------------------------- | ----- | ---------- | ------ | --------------------------------------------------- |
 | IMP-05.1  | Add industry-research and action-extraction skills                     | AC    | —          | done   | —                                                   |
 | IMP-05.2  | Add taxonomy, front-matter and check.py scripts                        | AC    | —          | done   | —                                                   |
 | IMP-05.3  | Add AGENTS.md, learning loop and evals                                 | AC    | IMP-05.2   | done   | —                                                   |
@@ -98,12 +102,13 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 | IMP-05.9  | Compare Rovo with Claude + MCP for Jira and Confluence                 | AC    | —          | later  | —                                                   |
 | IMP-05.10 | Trial Cloudflare AI on a small agentic tool; share with the AI chapter | AC    | —          | next   | Trial Cloudflare AI on a small agentic tool         |
 | IMP-05.11 | Design streamlined work and people repos with a thin shared harness    | AC    | —          | later  | —                                                   |
+| IMP-05.12 | Create a reusable harness for all my repos                             | AC    | —          | next   | Create a reusable harness for all my repos          |
 
 ## Status & Next Action
 
 **Status:** In progress
 
-**Next action:** Run the evals baseline and first cross-review (IMP-05.5, IMP-05.6), and trial Cloudflare AI on a small agentic tool (IMP-05.10) to build capability ahead of the 2027 pivot.
+**Next action:** Create a reusable harness for all AC's repos (IMP-05.12). The evals baseline and first cross-review (IMP-05.5, IMP-05.6) and the Cloudflare AI trial (IMP-05.10) stay next.
 
 ## Outcome
 
