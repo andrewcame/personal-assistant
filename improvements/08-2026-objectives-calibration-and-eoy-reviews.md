@@ -4,7 +4,7 @@ tag: Objectives & reviews
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-27
+updated: 2026-12-14
 pillars: [P1]
 focus: [people]
 jd: [JD-01, JD-03]
@@ -92,10 +92,14 @@ people: [TMW, DA, MP, KB, JS, JFG, GL]
 
 - Cards "Attend the calibration session" and "Update my own objectives ahead of my EOY" found Done. IMP-08.5 and IMP-08.10 marked done. AC attended the calibration session on 2026-11-18 and represented the team; achievement logged. Card "Book in EOY reviews for team" is Done (booking complete; AC still needs to prep for the calls). IMP-08.6 promoted to doing with card "Deliver end-of-year reviews for the team" (due 2026-12-14): review calls are w/c 2026-12-14, not next week.
 
+### 2026-12-14
+
+- AC confirmed TMW's EOY review is done. Remaining team reviews and AC's own EOY review are due by 2027-01-15; no individual results or ratings are recorded here.
+
 ## Roadmap
 
 | ID        | Step                                                               | Owner | Depends on | Status | Card                                                           |
-|-----------|--------------------------------------------------------------------|-------|------------|--------|----------------------------------------------------------------|
+| --------- | ------------------------------------------------------------------ | ----- | ---------- | ------ | -------------------------------------------------------------- |
 | IMP-08.1  | Book objectives meeting with GL                                    | AC    | —          | done   | —                                                              |
 | IMP-08.2  | Hold objectives calls with the team (w/c 2026-11-02)               | AC    | —          | done   | —                                                              |
 | IMP-08.3  | Record objectives and evidence in team profiles                    | AC    | IMP-08.2   | done   | —                                                              |
@@ -111,7 +115,7 @@ people: [TMW, DA, MP, KB, JS, JFG, GL]
 
 **Status:** In progress
 
-**Next action:** Calibration is done. Prepare for the end-of-year review calls (w/c 2026-12-14; reviews due by 2027-01-15) from the objectives, comments and evidence in team profiles under the [people-records standard](../team/README.md#writing-standard). Flag any missing submissions rather than filling gaps by inference. Ratings and sensitive fields go straight into the People template, never here.
+**Next action:** Complete the remaining team and AC end-of-year reviews by 2027-01-15; TMW's review is done.
 
 ## Outcome
 

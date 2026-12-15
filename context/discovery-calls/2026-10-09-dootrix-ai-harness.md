@@ -144,7 +144,7 @@ people: [GH, DG, DW, JT, JB]
 - **Model and cost literacy:** orchestration, worker-model selection and token/API cost tracking are part of the engineering operating model. For my role, this links AI adoption to sustainable cost, approved data handling and quality outcomes, not just tool access.
 - **Trial design matters:** GH's original one-team trial intent was lost when colleagues treated the harness as a golden bullet. The learning for adoption is to set expectations that a bounded trial is for discovering limitations and improving the process, not validating a predetermined success story.
 - **Outcome-focused adoption:** the value is reliable coverage, fewer repeated mistakes and a workflow other engineers can use. Harness complexity or the number of skills is not the outcome.
-- **Appium as a future application:** the combination of project context, activity-based skills, reusable setup scripts and review fits the existing Appium initiative. Implementation is a future action; this record keeps the learning separate from a delivery plan.
+- **Appium as a possible application:** the combination of project context, activity-based skills, reusable setup scripts and review could fit mobile coverage work tracked in [CH-09](../../challenges/09-population-scale-mobile-app-testing.md). This is a historical idea, not a confirmed current action.
 
 ## Wider Engineering And Commercial Context
 
@@ -185,12 +185,12 @@ people: [GH, DG, DW, JT, JB]
 
 ## Follow-Ups
 
-- **Future application: implement a similar approach for Appium** - Owner: AC - Destination: [Appium initiative](../jira-initiatives/02-appium-ai-led-first-pass.md) - Recorded from AC's clarification after the call. No timing or detailed implementation plan is set here; the current focus is understanding the practices.
+- **Possible application: consider a similar approach for Appium** - Owner: AC - Destination: [Challenge 09](../../challenges/09-population-scale-mobile-app-testing.md) - Recorded from AC's clarification after the call. No timing or current action was confirmed; the focus at the time was understanding the practices.
 
 ## Possible Outputs
 
 - Learning reference for [Challenge 11 - QA engagement in AI-assisted delivery](../../challenges/11-qa-engagement-in-ai-paired-initiative-delivery.md): QA methods made reusable within the engineering workflow.
-- Design reference for the [Appium AI-led first pass](../jira-initiatives/02-appium-ai-led-first-pass.md): context, skills, models and scripts working together. This is not yet an implementation specification.
+- Possible design reference for mobile coverage work in [Challenge 09](../../challenges/09-population-scale-mobile-app-testing.md): context, skills, models and scripts working together. This is not an implementation specification or a confirmed task.
 
 ## Open Questions
 

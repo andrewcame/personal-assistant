@@ -138,6 +138,12 @@ def parse_roadmap(text: str) -> list[dict] | None:
     return steps
 
 
+def has_no_current_action(text: str) -> bool:
+    """Whether the record explicitly says its next action is None."""
+    m = re.search(r"^\*\*Next action:\*\*\s*(.*?)\s*$", text, re.M | re.I)
+    return bool(m and re.match(r"None(?:\b|[.!;])", m.group(1).strip(), re.I))
+
+
 def load_records() -> list[dict]:
     records = []
     for kind, (folder, prefix) in RECORD_DIRS.items():
@@ -264,7 +270,8 @@ def validate() -> int:
             for d in st["deps"]:
                 if d not in all_steps and d not in known_ids:
                     err(r["path"], f"roadmap step {st['id']} depends on unknown '{d}'")
-        if live and fm.get("status") != "on-hold" and fm.get("horizon") in ("now", "next") and not any(st["status"] in FIRST_UP for st in rm):
+        if (live and fm.get("status") != "on-hold" and fm.get("horizon") in ("now", "next")
+                and not any(st["status"] in FIRST_UP for st in rm) and not has_no_current_action(r["text"])):
             warn(r["path"], "Now/Next record has no 'doing' or 'next' roadmap step")
 
     valid_tags = tax["pillars"] | tax["jd"] | tax["goals"] | tax["lenses"] | tax["values"] | known_ids

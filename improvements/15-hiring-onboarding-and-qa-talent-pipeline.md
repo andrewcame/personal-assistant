@@ -2,14 +2,15 @@
 id: IMP-15
 tag: Talent pipeline
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: done
+horizon: none
+updated: 2026-12-14
 pillars: [P1]
 focus: [people]
 jd: [JD-04]
 goals: []
-links: [CH-05]
+outcome: none
+links: [CH-05, IMP-22]
 people: []
 ---
 
@@ -17,7 +18,7 @@ people: []
 
 ## Context
 
-- Source: job-spec responsibility JD-04 (hiring, onboarding, QA talent pipeline) and the [90-day plan](../context/my-role/90-day-plan.md) ("hiring and talent pipeline view in place"). Opened 2026-11-04 because no open record carries JD-04. Assumed required until closed.
+- Source: job-spec responsibility JD-04 (hiring, onboarding, QA talent pipeline) and the [90-day plan](../context/my-role/90-day-plan.md) ("hiring and talent pipeline view in place"). Opened 2026-11-04 because no open record carries JD-04. This was the opening assumption; AC closed the record on 2026-12-14 as superseded by IMP-22, with no hiring or onboarding outcome recorded as delivered.
 - [CH-05 Growth headroom and talent pipeline](../challenges/05-qa-growth-headroom-and-talent-pipeline.md) was resolved for now on 2026-10-15, to be revisited in 2027 planning.
 
 ## Objective
@@ -39,25 +40,16 @@ people: []
 
 - Opened from the job-spec gap check.
 
-## Legacy Value
+### 2026-12-14
 
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** Hiring, onboarding and QA talent pipeline view
-- **Revive if:** next year's team shape is known; this depends on it.
-
-## Roadmap
-
-| ID | Step | Owner | Depends on | Status | Card |
-|----|------|-------|------------|--------|------|
-| IMP-15.1 | Build a view of the QA talent pipeline and gaps (2027 planning) | AC | — | later | — |
+- AC closed this as superseded by the next-year structure plan in [IMP-22](22-flat-qa-structure.md). Promotion and organisational constraints remain; hiring and onboarding needs are not recorded as solved.
 
 ## Status & Next Action
 
-**Status:** Not started — Later (2027 planning).
+**Status:** Done — superseded by IMP-22; hiring and onboarding outcomes are not recorded as delivered.
 
-**Next action:** Revisit in 2027 planning (IMP-15.1).
+**Next action:** None.
 
 ## Outcome
 
-- Completed:
-- Result: [achievement, team evidence, both or none — set `outcome:` in the front-matter when closed]
+- Closed as superseded on 2026-12-14; no achievement logged.

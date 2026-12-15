@@ -23,7 +23,7 @@ Keeps `context/my-role/horizons.md` an accurate plan rather than a wish list. Ru
 4. **Promote** — propose what moves from Next to Now to fill freed capacity, using the Decision Lens and the driving theme. When a record is promoted from Later to Next, or Next to Now, its first-up step needs a card (notion-sync Flow 2: `Backlog` for Next, `To Do` for Now; a Backlog card moves to `To Do` when the record reaches Now).
 5. **New direction** — check new leadership direction entries: does anything add, remove, or re-order outcomes? Does the driving theme still hold?
 6. **Orphans** — open records not linked from any horizon row: propose linking them, or confirm they're intentionally off-plan.
-7. **Gaps** — run `python scripts/check.py coverage`. For each job-spec responsibility with no open record, and each plan item with no record, propose a new improvement or challenge (assumed required until AC closes it as already done), with its `horizons.md` row. Note other blind spots the plan doesn't address.
+7. **Gaps** — run `python scripts/check.py coverage`. Treat each job-spec responsibility with no open record and each plan item with no record as a candidate to discuss, not an assumed commitment. Ask AC whether it is relevant and active before proposing a new improvement or challenge and `horizons.md` row. Note other blind spots without turning them into work automatically.
 8. **Consolidate learnings** — for each line in `state/learnings.md` older than a month, propose moving it into the agent, skill, template, or `AGENTS.md` it belongs to, then retiring it from the learnings file. Flag any learning that has been contradicted in practice.
 
 ## Output

@@ -4,7 +4,7 @@ tag: QA in AI delivery
 type: challenge
 status: open
 horizon: later
-updated: 2026-11-16
+updated: 2026-12-14
 pillars: [P3, P6, P9]
 focus: [ownership]
 jd: [JD-07, JD-13]
@@ -164,29 +164,29 @@ _From two reads logged as [industry signals](../context/industry-signals.md): Na
 
 - AC marked this a carry-forward candidate for the new role (bigger test improvements). Horizon Later; no cards until the new remit is known.
 
+### 2026-12-14 — review
+
+- AC confirmed the challenge remains open and should stay in Later. The proposed next actions are consolidated into one future task to review next steps; no model, scope, priority, or card is agreed.
+
 ## Roadmap
 
-| ID      | Step                                                                                               | Owner | Depends on       | Status | Card |
-|---------|----------------------------------------------------------------------------------------------------|-------|------------------|--------|------|
-| CH-11.1 | Raise QA engagement model at leadership call                                                       | AC    | —                | done   | —    |
-| CH-11.2 | Take three-touchpoint model to the QA lead sync                                                    | AC    | CH-11.7          | later  | —    |
-| CH-11.3 | Argue environments and test data as precondition with GL                                           | AC    | CH-11.7          | later  | —    |
-| CH-11.4 | Trial mutation testing on one core domain area                                                     | AC    | —                | later  | —    |
-| CH-11.5 | Test slice sizing on the first AI-paired initiative                                                | AC    | CH-11.2, CH-09.8 | later  | —    |
-| CH-11.6 | Agree QA engagement model for AI-paired delivery                                                   | AC    | CH-11.4, CH-11.5 | later  | —    |
-| CH-11.7 | Own discovery: read research brief, then talk to engineers and leads                               | AC    | —                | later  | —    |
-| CH-11.8 | Agree interim model: QA does one e2e ticket once coding is done, with input throughout (tentative) | AC    | —                | done   | —    |
-| CH-11.9 | Automate the e2e ticket using dynamic Portal member creation                                       | AC    | CH-11.8          | later  | —    |
+| ID       | Step                                                                                               | Owner | Depends on       | Status  | Card |
+| -------- | -------------------------------------------------------------------------------------------------- | ----- | ---------------- | ------- | ---- |
+| CH-11.1  | Raise QA engagement model at leadership call                                                       | AC    | —                | done    | —    |
+| CH-11.2  | Take three-touchpoint model to the QA lead sync                                                    | AC    | CH-11.7          | dropped | —    |
+| CH-11.3  | Argue environments and test data as precondition with GL                                           | AC    | CH-11.7          | dropped | —    |
+| CH-11.4  | Trial mutation testing on one core domain area                                                     | AC    | —                | dropped | —    |
+| CH-11.5  | Test slice sizing on the first AI-paired initiative                                                | AC    | CH-11.2          | dropped | —    |
+| CH-11.6  | Agree QA engagement model for AI-paired delivery                                                   | AC    | CH-11.4, CH-11.5 | dropped | —    |
+| CH-11.7  | Own discovery: read research brief, then talk to engineers and leads                               | AC    | —                | dropped | —    |
+| CH-11.8  | Agree interim model: QA does one e2e ticket once coding is done, with input throughout (tentative) | AC    | —                | done    | —    |
+| CH-11.9  | Automate the e2e ticket using dynamic Portal member creation                                       | AC    | CH-11.8          | dropped | —    |
+| CH-11.10 | Review next steps                                                                                  | AC    | —                | later   | —    |
 
 ## Status & Next Action
 
-- _2026-10-23:_ tentatively agreed that QA does one e2e ticket once coding is done, with input throughout while the team manages delivery. This should carry the sunset mission; the longer-term QA model still needs thinking (CH-11.6). Dynamic Portal member creation (IMP-02) will make automating that ticket possible.
-- _2026-10-15:_ research brief started: [QA in AI-paired delivery](../context/research/2026-10-15-qa-in-ai-paired-delivery.md).
+**Status:** Open — the longer-term QA engagement approach remains unresolved.
 
-_2026-10-15:_ AC wants to do his own discovery and research on QA in AI-paired delivery before taking a model to the lead sync (CH-11.7).
+**Next action:** Review next steps (CH-11.10). No further scope or priority is set.
 
-**Status:** Open — raised 2026-09-30 at the leadership call with GL, DJ, and GH. External reference points added 2026-09-30.
-- **Next action:** Bring the three-touchpoint model and the probability/impact/detectability review scale to the QA lead sync for reaction, and test the slice-sizing question against the first initiative run this way.
-- **Next action:** Trial mutation testing on one core domain area to get a real signal on AI-drafted test quality before the model scales.
-- **Next action:** Use the DORA amplifier finding to argue environments and test data as a precondition for the new delivery model in the next 1:1 with GL.
-- **Related:** [Leadership direction 2026-09-30](../context/leadership-direction.md) · [QA operating model](../ways-of-working/qa-team-operating-model.md#qa-engagement-in-paired-ai-assisted-initiative-delivery) · [Challenge 10 — Pico source of truth](10-pico-source-of-truth-and-exerp-dependent-test-strategy.md)
+**Related:** [Leadership direction 2026-09-30](../context/leadership-direction.md) · [QA operating model](../ways-of-working/qa-team-operating-model.md#qa-engagement-in-paired-ai-assisted-initiative-delivery) · [Challenge 10 — Pico source of truth](10-pico-source-of-truth-and-exerp-dependent-test-strategy.md)

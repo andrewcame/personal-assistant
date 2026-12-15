@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "generated_at": "2040-01-15T12:00:00+00:00",
+  "audience": "private-dashboard",
+  "plan": {
+    "status": "available",
+    "observed_at": "2040-01-15T12:00:00+00:00",
+    "freshness": "unknown",
+    "items": [{
+      "id": "CH-01", "kind": "challenge", "horizon": "now", "record_status": "open",
+      "title": {"status": "available", "text": "Fictional plan"},
+      "focus": ["automation"],
+      "roadmap_status": "available",
+      "steps": [
+        {"id": "CH-01.1", "status": "doing", "description": {"status": "available", "text": "Fictional action <script>"}, "notion_status": "unknown"},
+        {"id": "CH-01.2", "status": "next", "description": {"status": "pending", "text": null}, "notion_status": "unknown"}
+      ],
+      "next_step_id": "CH-01.1", "notion_status": "unknown"
+    }],
+    "message": null
+  },
+  "upcoming": {
+    "status": "available", "observed_at": "2040-01-15T12:00:00+00:00", "freshness": "unknown",
+    "items": [{"text": {"status": "available", "text": "Fictional dated item 2040-02-01"}}], "message": null
+  },
+  "signals": {
+    "status": "available", "observed_at": "2040-01-15T12:00:00+00:00", "freshness": "unknown",
+    "items": [
+      {"kind": "leadership", "date": "2040-01-10", "title": {"status": "available", "text": "Fictional leadership"}},
+      {"kind": "industry", "date": "2040-01-11", "title": {"status": "pending", "text": null}},
+      {"kind": "conversation", "date": "2040-01-09", "title": {"status": "available", "text": "Fictional conversation"}}
+    ], "message": null
+  },
+  "notion": {"status": "unavailable", "message": "Notion source unavailable"},
+  "provenance": {"plan": ["challenges", "improvements"], "upcoming": ["upcoming"], "signals": ["leadership", "industry", "conversations"]},
+  "links": []
+}

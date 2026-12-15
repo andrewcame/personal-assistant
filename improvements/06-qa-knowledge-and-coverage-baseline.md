@@ -4,7 +4,7 @@ tag: Coverage baseline
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-25
+updated: 2026-12-14
 pillars: [P2]
 focus: [automation]
 jd: [JD-09]
@@ -37,6 +37,10 @@ people: []
 
 ## Actions & Progress
 
+### 2026-12-07
+
+- Notion card "Map automation coverage, results" (renamed from "...ownership and gaps") found Done in the 2026-12-07 sync (Flow 6). Roadmap IMP-06.7 marked done. No open step or card remains on this record; next step to be set by AC.
+
 ### 2026-11-25
 
 - Revived in Now as a lightweight view of retained automation: packs and journeys covered, run cadence and results, owners, known gaps and unreliable tests. No commitment to Report Portal.
@@ -67,27 +71,11 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 - AC moved this improvement from Now to Later: in progress, but less urgent than the other Now work. Its Notion cards (Update Miro functional QA board; Tidy up QA Confluence; Add a Confluence page for links to all E2E results; Create Confluence pages for the manual and automation packs) moved from To Do to Backlog. Steps IMP-06.1 to IMP-06.3 set to next.
 
-## Legacy Value
-
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** First-pass coverage register (journey, market, repo, owner, cadence, gap)
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
-- **Notion card detail captured 2026-11-16 (cards archived 2026-11-16):**
-  - Card "Create Confluence pages for the manual and automation packs and run status": include when they run, AI-generated coverage, gaps to be confirmed.
-  - Card "Update Miro functional QA board": document out the microsite portal; add in all automation repos where coverage exists.
-  - Card "Tidy up QA Confluence": explore what Confluence documentation can do and what AI it offers; whether how-to guides should live there. Confluence (QA space) is the home for future docs for now; other options can be investigated later.
-
 ## Roadmap
 
-| ID       | Step                                                                             | Owner | Depends on         | Status | Card                                                 |
-|----------|----------------------------------------------------------------------------------|-------|--------------------|--------|------------------------------------------------------|
-| IMP-06.1 | Build Miro functional QA board (first functional map)                            | AC    | —                  | later  | —                                                    |
-| IMP-06.2 | Decide home of QA docs and Confluence structure                                  | AC    | —                  | later  | —                                                    |
-| IMP-06.3 | Create Confluence automation links page                                          | AC    | IMP-06.2           | later  | —                                                    |
-| IMP-06.4 | Link references to Jira metrics and coverage items                               | AC    | IMP-06.3, IMP-04.2 | later  | —                                                    |
-| IMP-06.5 | Draft first-pass coverage register                                               | AC    | IMP-06.1, CH-07.2  | later  | —                                                    |
-| IMP-06.6 | Create Confluence pages for the manual and automation packs and their run status | AC    | IMP-06.2           | later  | —                                                    |
-| IMP-06.7 | Map retained automation coverage, results, ownership and gaps                    | AC    | —                  | doing  | Map automation coverage, results, ownership and gaps |
+| ID       | Step                                                          | Owner | Depends on | Status | Card                             |
+| -------- | ------------------------------------------------------------- | ----- | ---------- | ------ | -------------------------------- |
+| IMP-06.7 | Map retained automation coverage, results, ownership and gaps | AC    | —          | done   | Map automation coverage, results |
 
 ## Status & Next Action
 
@@ -95,7 +83,7 @@ _2026-11-10: triaged as **leave in a good place** ([CH-13](../challenges/13-2027
 
 **Status:** In progress
 
-**Next action:** Map the retained packs, their coverage, run cadence, results, owners and known gaps (IMP-06.7).
+**Next action:** None. AC confirmed IMP-06 remains open and valuable, but has no current action; whether it is superseded depends on the Pico/Exerp decision.
 
 ## Outcome
 

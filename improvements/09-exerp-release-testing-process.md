@@ -2,13 +2,14 @@
 id: IMP-09
 tag: Exerp release process
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: done
+horizon: none
+updated: 2026-12-14
 pillars: [P5, P8, P6]
 focus: [ownership, productivity]
 jd: [JD-09]
 goals: []
+outcome: achievement
 links: [CH-12, CH-13]
 people: [MJ]
 ---
@@ -45,30 +46,18 @@ people: [MJ]
 
 - IMP-09.2 reframed by AC: get access to the Exerp release calendar in Confluence, so upcoming Exerp releases can be shown in the weekly report.
 
-## Legacy Value
-
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** Defined, risk-based process for Exerp release and upgrade testing
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
-
 ## Roadmap
 
-| ID       | Step                                                   | Owner | Depends on         | Status | Card                                                      |
-|----------|--------------------------------------------------------|-------|--------------------|--------|-----------------------------------------------------------|
-| IMP-09.1 | Agree process outline and owner with the Lead QAs      | AC    | CH-12.1            | later  | —                                                         |
-| IMP-09.2 | Get access to the Exerp release calendar in Confluence | AC    | —                  | later  | —                                                         |
-| IMP-09.3 | Draft risk-based scope, ticket ownership and sign-off  | AC    | IMP-09.1, IMP-09.2 | later  | —                                                         |
-| IMP-09.4 | Document and agree the process with the Lead QAs       | AC    | IMP-09.3           | later  | —                                                         |
+| ID | Step | Owner | Depends on | Status | Card |
+| --- | ---- | ----- | ---------- | ------ | ---- |
 
 ## Status & Next Action
 
-_Parked 2026-11-10: moved from Next to Later in the 2027 transition triage ([CH-13](../challenges/13-2027-business-direction-transition.md)); close with `outcome: none` once CH-13 confirms what of our ecosystem remains (the team will not manage any of the systems)._
+**Status:** Done — shares the process outcome recorded under [Challenge 12](../challenges/12-exerp-release-testing-process.md); no duplicate achievement is logged.
 
-**Status:** Not started
-
-**Next action:** Discuss with the Lead QAs; agree the process outline and an owner; get access to the Exerp release calendar in Confluence and add upcoming releases to the weekly report.
+**Next action:** None.
 
 ## Outcome
 
-- Completed:
-- Logged achievement:
+- Completed: Confirmed by AC on 2026-12-14; work date not provided.
+- Logged achievement: [Standardised the process across the QAs](../achievements/2026.md#2026-12-14---standardised-the-process-across-the-qas-work-date-not-provided), recorded under Challenge 12.

@@ -2,9 +2,9 @@
 id: IMP-03
 tag: Load testing
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: not-started
+horizon: later
+updated: 2026-12-14
 pillars: [P7]
 focus: [automation]
 jd: [JD-11]
@@ -35,9 +35,13 @@ people: [GL, GH, DJ]
 
 ## Actions & Progress
 
-### 2026-11-16 (legacy review)
+### 2026-12-14 (review)
 
-- Moved to legacy at AC's review of every record under the 2027 transition: the new business direction overtakes it. Kept for reference; see Legacy Value below.
+- AC confirmed this remains a later, lower-priority initiative.
+
+### 2026-11-16 (earlier review)
+
+- Moved to legacy at AC's review under the 2027 transition. This disposition was superseded by AC's 2026-12-14 decision to retain it as later work.
 
 ### 2026-09-15
 
@@ -57,27 +61,20 @@ Source: [2026-11-04 Platform Technical Lead](../context/discovery-calls/2026-11-
 
 - AC and AE aligned on layers: prod testing and staging testing both matter, tests are tagged so some run in staging and some in prod, and the direction is to run tests all the time overnight, with load testing. This supports the nightly staging run in IMP-03.1, which needs staging to be valuable first (backend coverage, IMP-11 Backend tests).
 
-## Legacy Value
+## Priority
 
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** NFR partnership with Head of SE and Principal SE; NFR coverage visible
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
+- AC confirmed on 2026-12-14 that this is a later initiative and lower priority. It is not started; no current next action is set.
 
 ## Roadmap
 
-| ID       | Step                                                 | Owner | Depends on         | Status | Card |
-|----------|------------------------------------------------------|-------|--------------------|--------|------|
-| IMP-03.1 | Design nightly staging performance run and scenarios | AC    | —                  | later  | —    |
-| IMP-03.2 | Agree overnight Exerp test instance ramp-up          | AC    | IMP-03.1           | later  | —    |
-| IMP-03.3 | Feed results into morning staging alert review       | AC    | IMP-03.1, IMP-01.4 | later  | —    |
-| IMP-03.4 | Validate staging as the UK load test environment     | AC    | IMP-03.3, CH-10.7  | later  | —    |
-| IMP-03.5 | Retire the Southampton satellite Exerp test instance | AC    | IMP-03.4           | later  | —    |
+| ID | Step | Owner | Depends on | Status | Card |
+| --- | ---- | ----- | ---------- | ------ | ---- |
 
 ## Status & Next Action
 
 **Status:** Not started
 
-**Next action:** Design the nightly staging performance run (scope, scenarios that would realistically catch usage/memory creep, and how results feed into existing staging/app alerting review).
+**Next action:** None set; no user-confirmed task is currently recorded.
 
 ## Outcome
 

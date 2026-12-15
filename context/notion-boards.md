@@ -29,7 +29,7 @@ Both sit under AC's **Work** page in Notion. The "To-Do Completion" database on 
 - **Record values:** go in the `Record` property as `<ID> <tag>`. The ID at the start is what agents and the dashboard match on, so never drop it. Add a new option when a new record is created; untagged cards are fine for quick tasks.
 - **Legacy records have no cards** (from 2026-11-16). Their Backlog cards are archived, with AC's OK, once the detail is in the record.
 - **Column rule:** "To Do" means in progress. A card for a **Now** step sits in `To Do`; a card for a **Next** or **Later** step sits in `Backlog`. Only Now work goes in To Do.
-- **No initiative cards:** cards are created for improvements (`IMP-`) and challenges (`CH-`) only. Jira delivery is tracked in Jira; its tasks go against the parent record. Cards still tagged `INI-01` or `INI-02` count towards IMP-02 and CH-09 respectively and should be retagged.
+- **No initiative cards:** cards are created for improvements (`IMP-`) and challenges (`CH-`) only. Jira delivery is tracked in Jira; its tasks go against the parent record. Do not infer a parent for unknown or retired record tags; flag them for user review.
 - **Admin-only mapping:** `Admin` (BAU) is the only category value. A card with no `Record` value, or only `Admin`, is unmapped and ties to no challenge or improvement. Only a CH-/IMP- ID in `Record` links a card to a record.
 - **Cards owned by others:** title them "Monitor X", not "Do X".
 - **"Open"** means Status is Backlog or To Do.

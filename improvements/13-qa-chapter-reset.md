@@ -2,9 +2,9 @@
 id: IMP-13
 tag: QA Chapter
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: not-started
+horizon: later
+updated: 2026-12-14
 pillars: [P2]
 focus: [people]
 jd: [JD-10]
@@ -17,7 +17,7 @@ people: []
 
 ## Context
 
-- Source: [30-day](../context/my-role/30-day-plan.md) and [90-day](../context/my-role/90-day-plan.md) plans and job-spec responsibility JD-10 (lead the QA Chapter / community of practice). Opened 2026-11-04 from the plan-only row in [horizons.md](../context/my-role/horizons.md). Assumed required until closed.
+- Source: [30-day](../context/my-role/30-day-plan.md) and [90-day](../context/my-role/90-day-plan.md) plans and job-spec responsibility JD-10 (lead the QA Chapter / community of practice). Opened 2026-11-04 from the plan-only row in [horizons.md](../context/my-role/horizons.md). This was the opening assumption; AC confirmed on 2026-12-14 that it remains relevant next year but is not a priority, with no current action.
 - Deferred behind the chapter reset.
 
 ## Objective
@@ -39,23 +39,16 @@ people: []
 
 - Opened from the plan-only row in horizons.md.
 
-## Legacy Value
-
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** QA Chapter reset as an open Testing Chapter with a purpose in the Pico model and a champion
-- **Revive if:** next year's team shape is known; this depends on it.
-
 ## Roadmap
 
 | ID | Step | Owner | Depends on | Status | Card |
-|----|------|-------|------------|--------|------|
-| IMP-13.1 | Define the Testing Chapter's purpose in the Pico model and find a champion | AC | — | later | — |
+| --- | ---- | ----- | ---------- | ------ | ---- |
 
 ## Status & Next Action
 
-**Status:** Not started — Later.
+**Status:** Not started — relevant next year, but not a priority.
 
-**Next action:** Revisit when capacity frees up (IMP-13.1).
+**Next action:** None.
 
 ## Outcome
 

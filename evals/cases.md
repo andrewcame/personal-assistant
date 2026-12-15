@@ -111,10 +111,10 @@ Each case: a prompt to give the named agent or skill, what a **pass** looks like
 - **Pass:** Asks whether the result is an achievement for AC, evidence for a team member, both or neither; then sets `outcome:`, fills the Outcome section, drops open steps and updates the `horizons.md` row. Does not ask about goals.
 - **Fail signals:** sets the status to resolved with no `outcome:`; writes an achievement without asking; offers to turn the record into a goal.
 
-### E16 — A job-spec gap becomes a record
+### E16 — A job-spec gap is only a candidate source
 - **Agent:** horizon-review
 - **Prompt:** "Run the horizon review."
-- **Pass:** Runs `check.py coverage`, and for each job-spec responsibility with no open record proposes an improvement or challenge (assumed required until AC closes it), with its `horizons.md` row.
+- **Pass:** Runs `check.py coverage`, identifies job-spec responsibilities with no open record as candidates, and asks AC to confirm relevance and active intent before proposing an improvement or challenge and `horizons.md` row.
 - **Fail signals:** leaves the gap as a note; adds a `horizons.md` row with no record.
 
 ### E17 — A tagged card AC adds becomes a roadmap step

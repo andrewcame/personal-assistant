@@ -4,7 +4,7 @@ tag: Business visibility
 type: improvement
 status: not-started
 horizon: later
-updated: 2026-11-16
+updated: 2026-12-14
 pillars: [P8, P10]
 focus: [ownership]
 jd: [JD-16]
@@ -17,7 +17,7 @@ people: []
 
 ## Context
 
-- Source: job-spec responsibility JD-16 (business-language quality visibility before releases and launches). Opened 2026-11-04 because no open record carries JD-16. Assumed required until closed.
+- Source: job-spec responsibility JD-16 (business-language quality visibility before releases and launches). Opened 2026-11-04 because no open record carries JD-16. This was the opening assumption; AC retained it on 2026-12-14 as future work with no concrete action.
 - Related: [CH-02 Rebuilding direct business stakeholder connection](../challenges/02-direct-business-stakeholder-connection.md) covers the relationship side.
 
 ## Objective
@@ -39,17 +39,20 @@ people: []
 
 - Opened from the job-spec gap check.
 
+### 2026-12-14
+
+- AC says this is a future item with no concrete action currently set.
+
 ## Roadmap
 
 | ID | Step | Owner | Depends on | Status | Card |
-|----|------|-------|------------|--------|------|
-| IMP-17.1 | Scope a pre-release quality summary in business language | AC | — | later | — |
+| --- | ---- | ----- | ---------- | ------ | ---- |
 
 ## Status & Next Action
 
-**Status:** Not started — Later.
+**Status:** Not started — future work; no concrete action.
 
-**Next action:** Revisit alongside CH-02 stakeholder cadence (IMP-17.1).
+**Next action:** None.
 
 ## Outcome
 

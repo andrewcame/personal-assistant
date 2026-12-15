@@ -3,8 +3,8 @@ id: IMP-19
 tag: Agentic QA
 type: improvement
 status: in-progress
-horizon: now
-updated: 2026-11-26
+horizon: next
+updated: 2026-12-14
 pillars: [P9]
 focus: [automation, productivity]
 jd: [JD-07]
@@ -13,7 +13,7 @@ links: [IMP-05, IMP-16, CH-11, CH-13]
 people: [GL, MP]
 ---
 
-# Improvement 19 — QA In Agentic Business Workflows (Foundry Or Similar)
+# Improvement 19 — QA In Agentic Business Workflows (Foundry / Durable Functions)
 
 ## Context
 
@@ -22,10 +22,8 @@ people: [GL, MP]
 
 ## Objective
 
-- Understand how QA works with agentic business workflows built in Foundry or similar: what building one involves, how to test it, and whether automated tests are possible.
-- AC upskilled first; the QA approach follows from that.
-- Validate workflow outcomes and user experience, including checking for hallucinations. Explore a shared QA harness and consistent approach across teams, rather than separate competing approaches.
-- MP partnering with Finance is a possible application of his payments experience, not an assignment or agreed partnership.
+- AC's live task is personal training on Foundry/Durable Functions, likely next year with no firm date. Its components are to review the agentic repo created by the Principal Engineer, take an introductory Foundry course, and update this repo with a possible QA strategy plus links to course notes and team notes shared in chat.
+- The QA role in future agentic workflows is not settled; no course, repo review, QA strategy, or notes are claimed as completed or available.
 
 ## Related
 
@@ -44,20 +42,21 @@ people: [GL, MP]
 
 - Opened from AC's review of all records under the 2027 transition. First task is AC's own upskilling; the existing card "Do some personal training on Foundry" was retagged to this record.
 
+### 2026-12-14
+
+- AC confirmed one live personal-training task, likely next year but without a firm date. The three components are repo review, an introductory Foundry course, and updating this repo with a possible QA strategy and links to course and team notes when available.
+
 ## Roadmap
 
-| ID       | Step                                                                             | Owner | Depends on | Status | Card                                 |
-|----------|----------------------------------------------------------------------------------|-------|------------|--------|--------------------------------------|
-| IMP-19.1 | Upskill: personal training on Foundry                                            | AC    | —          | doing  | Do some personal training on Foundry |
-| IMP-19.2 | Map what building an agentic business workflow involves and where QA fits        | AC    | IMP-19.1   | later  | —                                    |
-| IMP-19.3 | Explore outcome, user experience and hallucination checks and automation       | AC    | IMP-19.2   | later  | —                                    |
-| IMP-19.4 | Draft a shared QA approach and explore a harness for agentic workflows           | AC    | IMP-19.3   | later  | —                                    |
+| ID | Step | Owner | Depends on | Status | Card |
+| --- | ---- | ----- | ---------- | ------ | ---- |
+| IMP-19.1 | Do some personal training on Foundry/Durable Functions | AC | — | doing | Do some personal training on Foundry |
 
 ## Status & Next Action
 
 **Status:** In progress
 
-**Next action:** Do the Foundry training (IMP-19.1).
+**Next action:** Do some personal training on Foundry/Durable Functions (IMP-19.1; existing card "Do some personal training on Foundry"). The task is likely next year; no firm date is set.
 
 ## Outcome
 

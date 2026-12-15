@@ -4,7 +4,7 @@ tag: Frontend automation
 type: challenge
 status: open
 horizon: now
-updated: 2026-12-02
+updated: 2026-12-14
 pillars: [P4, P5, P8, P9]
 focus: [automation]
 jd: [JD-05, JD-06, JD-07, JD-09]
@@ -41,17 +41,21 @@ Explore the repository and inventory the tests first. Use the findings and confi
 
 ## Roadmap
 
-| ID      | Step                                                               | Owner | Depends on | Status | Ticket | Card                                                 |
-| ------- | ------------------------------------------------------------------ | ----- | ---------- | ------ | ------ | ---------------------------------------------------- |
-| CH-14.1 | Explore pico.frontend tests relevant to the new architecture       | AC    | —          | doing  | —      | Explore pico.frontend tests for the new architecture |
-| CH-14.2 | Decide which tests stay, change or retire and how they obtain data | AC    | CH-14.1    | later  | —      | —                                                    |
-| CH-14.3 | Update and verify retained tests for the confirmed architecture    | AC    | CH-14.2    | later  | —      | —                                                    |
+| ID      | Step                                                         | Owner | Depends on | Status | Ticket | Card                                                 |
+| ------- | ------------------------------------------------------------ | ----- | ---------- | ------ | ------ | ---------------------------------------------------- |
+| CH-14.1 | Explore pico.frontend tests relevant to the new architecture | AC    | —          | doing  | —      | Explore pico.frontend tests for the new architecture |
+
+## Actions & Progress
+
+### 2026-12-14 — investigation underway
+
+- AC confirmed he is investigating the repository now. The current task is the existing Notion card, “Explore pico.frontend tests for the new architecture” (CH-14.1).
 
 ## Status & Next Action
 
-**Status:** Open — exploring the pico.frontend tests has started (CH-14.1 doing); architecture and future ownership remain provisional.
+**Status:** Open — repository investigation is underway (CH-14.1 doing); architecture and future ownership remain provisional.
 
-**Next action:** Finish exploring the `pico.frontend` repository and list the existing tests in scope (CH-14.1).
+**Next action:** Continue the existing investigation, "Explore pico.frontend tests for the new architecture" (CH-14.1). No architecture, ownership, or completion decision is recorded.
 
 ## Outcome
 

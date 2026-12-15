@@ -103,7 +103,7 @@ _Last discussed: 2026-10-08_
 - Type: Manager update
 - Source: QA & Test Engineering Manager
 - Observation: KB has moved from Website to Mobile App and is now the sole QA in Apps. KB has expressed that he is happy to make the move. His cross-stack experience is a good basis for taking increasing ownership of the app quality domain; this is a development opportunity, not a confirmed promotion or role change.
-- Impact or relevance: The move gives Apps dedicated QA capacity and creates room for KB to build domain ownership and leadership evidence. The existing Appium initiative can be progressed with a view to handing over more of the work as KB develops familiarity.
+- Impact or relevance: The move gives Apps dedicated QA capacity and creates room for KB to build domain ownership and leadership evidence. Mobile coverage work is recorded in [CH-09](../challenges/09-population-scale-mobile-app-testing.md); its ownership remains as recorded there.
 - Follow-up or evidence needed: Agree clear app-quality objectives with KB, support his Appium onboarding, and identify the evidence and support needed for a possible future Lead QA pathway.
 
 ## 2026 Objectives
@@ -152,7 +152,7 @@ _As held in the performance system, recorded 2026-10-19. The WHAT rating is judg
 
 - Understand the app: architecture, release process, environments and test coverage. Flag any risk areas and gaps by the end of December.
 - Deliver QA for the app simplification and CAPI sunset missions.
-- Contribute to the Appium initiative: understand the framework, get comfortable with local setup and debugging, add any AI skills, and add new tests.
+- Contribute to mobile coverage work in [CH-09](../challenges/09-population-scale-mobile-app-testing.md): understand the framework, get comfortable with local setup and debugging, add any AI skills, and add new tests.
 - Comment (2026-11-04): none yet.
 
 ## Progression And Review Evidence

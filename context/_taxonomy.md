@@ -59,9 +59,9 @@ The focus area is the **category** shown on every dashboard card. It is stored i
 
 ## Hierarchy: Sources, Then A Challenge Or Improvement, Then Tasks
 
-1. A **source** (a call, something management said, an industry signal, the job spec, the 30/60/90-day plan, something AC said he'd do, a Notion idea) leads to a **challenge** (an issue to fix) or an **improvement** (something to change). A plan item or job-spec gap with no record is a source: open a record for it, assumed required until AC closes it as already done.
+1. A **source** (a call, something management said, an industry signal, the job spec, the 30/60/90-day plan, something AC said he'd do, a Notion idea) may lead to a **challenge** (an issue to fix) or an **improvement** (something to change). A plan item or job-spec gap with no record is a candidate source, not a commitment; confirm with AC that it is relevant and active before opening a record or task.
 2. Each is tracked through **tasks**: Notion To Do cards for AC, roadmap steps owned by others (monitored). Progress is recorded on the challenge or improvement. Ad hoc small tasks are not tracked here.
-3. If delivery needs code or other changes, it is a **Jira initiative**, tracked only in Jira. It shows on the record as the optional `jira:` label; there is no initiative record. (INI-01 and INI-02 were folded into IMP-02 and CH-09 on 2026-11-04; their source briefs are in [jira-initiatives](jira-initiatives).)
+3. If delivery needs code or other changes, it is a **Jira initiative**, tracked only in Jira. It shows on the record as the optional `jira:` label; there is no initiative record.
 4. When the record closes, `outcome:` says where the result landed: `achievement` (AC's log), `evidence` (a team member's Year-End Evidence), `both`, or `none`.
 
 | Field | On | Meaning |
@@ -112,7 +112,7 @@ Source: [goals/2026.md](../goals/2026.md) — 2026 goals are provisional.
 
 ## Record IDs
 
-Derived from the file number in each folder — no separate registration needed. Retired IDs are never reused: **CH-06** (retired 2026-10-14; person-specific content moved to the team profile); **INI-01** and **INI-02** (retired 2026-11-04; initiatives are now a `jira:` label on the parent: INI-01 became IMP-02, INI-02 became CH-09, and older notes that mention them stay valid).
+Derived from the file number in each folder — no separate registration needed. Retired IDs are never reused: **CH-06** (retired 2026-10-14; person-specific content moved to the team profile). Jira initiatives have no repository record ID; delivery is represented by the optional `jira:` label on the parent challenge or improvement.
 
 | Prefix | Folder                                   | Example  |
 |--------|------------------------------------------|----------|
@@ -134,7 +134,7 @@ Every challenge and improvement (a **CII**) carries a `## Roadmap` table: the or
 | Ticket | Optional. Jira key once the step is raised (e.g. `PICO-123`); shown on the dashboard as the card's next ticket. `—` if none yet |
 | Card | Optional. The exact title of the Notion To Do card for the step; the Tasks section of the dashboard matches it against the Notion snapshot to show whether the step is on Notion. `—` if none yet. Several steps may name the same card. An open card tagged to the record that no step names is added to the roadmap by notion-sync as a new step |
 
-- **First up** = steps with status `doing` or `next`. Every CII in the Now or Next horizon (unless `on-hold`) must have at least one, and each first-up step should have an open Notion card tagged with the record ID (named in `Card`; "Monitor …" for a step owned by someone else). The agent creates the first card, then the next when it is Done; later steps need no card yet.
+- **First up** = steps with status `doing` or `next`. A Now or Next CII with a confirmed current action (unless `on-hold`) has at least one, and each first-up step should have an open Notion card tagged with the record ID (named in `Card`; "Monitor …" for a step owned by someone else). A record explicitly marked as having no current action needs no first-up step or card until AC confirms new work. The agent creates the first card only for confirmed work, then the next when it is Done; later steps need no card yet.
 - Cross-record dependencies (e.g. `IMP-02.8` depends on `CH-10.3`) are kept in the roadmap tables. The first `doing` (else `next`) step is the card's **next ticket** on the Plan.
 
 ## Status Values

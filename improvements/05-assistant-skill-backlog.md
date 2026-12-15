@@ -3,8 +3,8 @@ id: IMP-05
 tag: Assistant
 type: improvement
 status: in-progress
-horizon: next
-updated: 2026-12-02
+horizon: later
+updated: 2026-12-14
 pillars: [P9]
 focus: [productivity]
 jd: [JD-07]
@@ -21,7 +21,7 @@ The repository currently uses five role-based agents. A small number of reusable
 
 ## Objective
 
-Identify and add only the skills that remove repeated procedural guidance without turning the repository into a complex multi-agent system.
+Consolidate the assistant and shared harness across AC's repos without turning the system into a complex multi-agent system. The first approved stage is the record-by-record review and stale-action cleanup; later architecture and dashboard work has not started.
 
 ## Related
 
@@ -38,6 +38,14 @@ Identify and add only the skills that remove repeated procedural guidance withou
 ### 2026-12-02
 
 - AC: IMP-05 is about improving the assistant repo and its tooling, not agentic business workflows (those are IMP-19). Its next task is a reusable harness that can be used across all of AC's repos (IMP-05.12). This narrows the 2026-11-16 scope widening.
+
+### 2026-12-14 — current work
+
+- AC confirmed IMP-05 is the current record for the approved shared-harness consolidation. The current stage is the gated review and cleanup of assistant records; this does not mean the reusable harness has been designed or implemented.
+
+### 2026-12-14 — stage one complete
+
+- Completed the gated record-by-record review and stale-action cleanup. The later shared-harness, team-data extraction and dashboard stages have not started.
 
 ### 2026-11-16 (legacy review)
 
@@ -89,26 +97,19 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 
 ## Roadmap
 
-| ID        | Step                                                                   | Owner | Depends on | Status | Card                                                |
-| --------- | ---------------------------------------------------------------------- | ----- | ---------- | ------ | --------------------------------------------------- |
-| IMP-05.1  | Add industry-research and action-extraction skills                     | AC    | —          | done   | —                                                   |
-| IMP-05.2  | Add taxonomy, front-matter and check.py scripts                        | AC    | —          | done   | —                                                   |
-| IMP-05.3  | Add AGENTS.md, learning loop and evals                                 | AC    | IMP-05.2   | done   | —                                                   |
-| IMP-05.4  | Build dashboard and Notion bridge                                      | AC    | IMP-05.2   | done   | —                                                   |
-| IMP-05.5  | Run evals baseline in Copilot and Claude                               | AC    | IMP-05.3   | next   | Run assistant evals baseline and first cross-review |
-| IMP-05.6  | Run the first cross-review                                             | AC    | IMP-05.3   | next   | Run assistant evals baseline and first cross-review |
-| IMP-05.7  | Trial weekly-review and gap-analysis; keep, adjust or drop             | AC    | —          | later  | —                                                   |
-| IMP-05.8  | Scope a QA automation-standards harness ahead of GL's 2027 harness     | AC    | —          | later  | —                                                   |
-| IMP-05.9  | Compare Rovo with Claude + MCP for Jira and Confluence                 | AC    | —          | later  | —                                                   |
-| IMP-05.10 | Trial Cloudflare AI on a small agentic tool; share with the AI chapter | AC    | —          | next   | Trial Cloudflare AI on a small agentic tool         |
-| IMP-05.11 | Design streamlined work and people repos with a thin shared harness    | AC    | —          | later  | —                                                   |
-| IMP-05.12 | Create a reusable harness for all my repos                             | AC    | —          | next   | Create a reusable harness for all my repos          |
+| ID        | Step                                               | Owner | Depends on | Status | Card |
+| --------- | -------------------------------------------------- | ----- | ---------- | ------ | ---- |
+| IMP-05.1  | Add industry-research and action-extraction skills | AC    | —          | done   | —    |
+| IMP-05.2  | Add taxonomy, front-matter and check.py scripts    | AC    | —          | done   | —    |
+| IMP-05.3  | Add AGENTS.md, learning loop and evals             | AC    | IMP-05.2   | done   | —    |
+| IMP-05.4  | Build dashboard and Notion bridge                  | AC    | IMP-05.2   | done   | —    |
+| IMP-05.12 | Review records and clean up actions (stage one)    | AC    | —          | done   | —    |
 
 ## Status & Next Action
 
-**Status:** In progress
+**Status:** In progress; stage one complete, later stages not started
 
-**Next action:** Create a reusable harness for all AC's repos (IMP-05.12). The evals baseline and first cross-review (IMP-05.5, IMP-05.6) and the Cloudflare AI trial (IMP-05.10) stay next.
+**Next action:** None. The approved first-stage review and cleanup are complete; the shared harness, team-data extraction and dashboard stages have not started.
 
 ## Outcome
 

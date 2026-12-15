@@ -2,15 +2,16 @@
 id: IMP-07
 tag: Payments cover
 type: improvement
-status: legacy
-horizon: legacy
-updated: 2026-11-16
+status: done
+horizon: none
+updated: 2026-12-14
 pillars: [P1, P6]
 focus: [people]
 jd: [JD-02]
+outcome: achievement
 goals: []
-links: [CH-13]
-people: [TMW, JFG]
+links: [CH-13, IMP-22]
+people: [TMW, JFG, IY]
 ---
 
 # Improvement 07 - Payments QA Cross-Training And Cover
@@ -44,31 +45,23 @@ people: [TMW, JFG]
 
 - Web responsibilities are settled enough (see CH-04). The plan is that JFG backfills Payments; the knowledge-transfer plan sits with TMW (his line manager) and MP (Payments lead), with AC following up. Treated as 2027 work; horizon Later.
 
-## Legacy Value
+### 2026-12-14
 
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** Payments QA cross-training and cover
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
+- AC confirmed JFG and IY have provided Payments cover when needed. The future flat structure is in [IMP-22](22-flat-qa-structure.md); it is not part of this completed outcome.
 
 ## Roadmap
 
-| ID       | Step                                                                                      | Owner | Depends on         | Status | Card                                                                     |
-|----------|-------------------------------------------------------------------------------------------|-------|--------------------|--------|--------------------------------------------------------------------------|
-| IMP-07.1 | Confirm Web responsibilities stable after TMW's move                                      | AC    | CH-04.4            | done   | —                                                                        |
-| IMP-07.2 | Agree shadowing or paired-testing scope with TMW and JFG                                  | AC    | IMP-07.1           | later  | —                                                                        |
-| IMP-07.3 | Agree how Payments requests support without a bottleneck                                  | AC    | IMP-07.2           | later  | —                                                                        |
-| IMP-07.4 | Start bounded Payments shadowing with JFG                                                 | TMW   | IMP-07.2, IMP-07.3 | later  | —                                                                        |
-| IMP-07.5 | Follow up with TMW (line manager) and MP (Payments lead) on JFG's Payments KT plan — 2027 | AC    | IMP-07.1           | later  | —                                                                        |
+| ID       | Step                                                 | Owner | Depends on | Status | Card |
+| -------- | ---------------------------------------------------- | ----- | ---------- | ------ | ---- |
+| IMP-07.1 | Confirm Web responsibilities stable after TMW's move | AC    | CH-04      | done   | —    |
 
 ## Status & Next Action
 
-_Parked 2026-11-10: moved from Next to Later in the 2027 transition triage ([CH-13](../challenges/13-2027-business-direction-transition.md)); close with `outcome: none` once CH-13 confirms what of our ecosystem remains (the team will not manage any of the systems)._
+**Status:** Done — JFG and IY provided Payments cover when needed.
 
-**Status:** Not started — Web responsibilities now settled; lower priority than microsite-sunset work.
-
-**Next action:** In 2027 planning, follow up with TMW and MP on the plan for JFG's Payments knowledge transfer (IMP-07.5). Backlog card held in Notion.
+**Next action:** None.
 
 ## Outcome
 
-- Completed:
-- Logged achievement: [to be added when delivered]
+- Completed: Work date not provided; confirmed by AC on 2026-12-14.
+- Logged achievement: [Payments cover by JFG and IY](../achievements/2026.md#2026-12-14---used-jfg-and-iy-for-cover-in-payments-when-needed-work-date-not-provided)
