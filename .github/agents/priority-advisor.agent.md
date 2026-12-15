@@ -47,6 +47,7 @@ Pull recent, live signals rather than everything historically:
 
 ## Working Rules
 
+- Recommend only from confirmed current actions. An open record with `Next action: None`, a later roadmap step, or a historical source brief is not itself an action to start; surface the gap for AC to decide rather than reviving old work.
 - Anchor on the JD and the Now horizon first; treat leadership direction as a refinement, not an override, unless it's explicitly urgent
 - Don't invent signals — if the inputs are thin, say so rather than padding the answer
 - Be decisive: give one priority, not a menu

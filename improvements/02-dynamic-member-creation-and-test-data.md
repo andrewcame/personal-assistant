@@ -2,15 +2,16 @@
 id: IMP-02
 tag: Member data
 type: improvement
-status: in-progress
-horizon: now
-updated: 2026-12-02
+status: done
+horizon: none
+updated: 2026-12-14
 pillars: [P5]
 focus: [automation]
 jd: [JD-06]
 goals: []
 links: [CH-10, CH-13]
 people: []
+outcome: achievement
 ---
 
 # Improvement 02 — Dynamic Member Creation And Automated Test Data Architecture
@@ -50,12 +51,12 @@ people: []
 ### 2026-10-13
 
 - Environments discussion leaning towards one Exerp test environment per brand, shared by previews and staging ([notes](../context/discovery-calls/2026-10-13-environments-exerp-per-brand.md)).
-- **Implication:** previews and staging would share member records in PureGym Test. Disposable, dynamically created or reserved members become a prerequisite for reliable preview automation, which strengthens the case for this improvement and its Jira initiative (Portal member creation).
+- **Implication:** previews and staging would share member records in PureGym Test. Disposable, dynamically created or reserved members become a prerequisite for reliable preview automation, strengthening the case for the Portal member-creation scope tracked under this improvement.
 - Payments is still not connected in the proposal, so the fully usable fresh-member limitation recorded on 2026-09-14 remains.
 
 ### 2026-10-15
 
-- INI-01 start sequenced after DA's current work; kick-off/refinement with the Lead QAs to agree the approach first.
+- Portal member-creation work was sequenced to start after DA's current work; kick-off/refinement with the Lead QAs was to agree the approach first.
 
 ### 2026-10-16 (ideas triage)
 
@@ -75,6 +76,11 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 
 - AC: the last Portal member-creation ticket is an observe step owned by DA, not an AC task. Added IMP-02.9 as the first-up step (doing, owner DA); its Notion card is "Monitor DA delivering last Portal member-creation ticket" in To Do.
 
+### 2026-12-14 — closed
+
+- AC confirmed the final PR is in and closed IMP-02. The achievement is recorded as “Guided the team to add portal automation”; no PR identifier or work date was supplied.
+- The wider cross-team test-data architecture discussion was not confirmed complete as part of this delivery; its remaining direction is not tracked as an open IMP-02 task. Exerp/Pico test boundaries remain covered by [CH-10](../challenges/10-pico-source-of-truth-and-exerp-dependent-test-strategy.md).
+
 ## Proposed Direction
 
 _Proposal for engineering discussion, not an architectural decision._
@@ -89,25 +95,24 @@ _Proposal for engineering discussion, not an architectural decision._
 
 ## Roadmap
 
-| ID       | Step                                                                                    | Owner | Depends on        | Status | Card                                                     |
-| -------- | --------------------------------------------------------------------------------------- | ----- | ----------------- | ------ | -------------------------------------------------------- |
-| IMP-02.1 | Agree Tech Challenges Board route for member creation                                   | AC    | —                 | done   | —                                                        |
-| IMP-02.2 | Clarify scope and limits in Pico architecture discovery                                 | AC    | —                 | done   | —                                                        |
-| IMP-02.3 | Scope Portal Web MVP as a Jira initiative                                               | AC    | IMP-02.2          | done   | —                                                        |
-| IMP-02.4 | Draft lookup, state-sourcing and disposable-state requirements                          | DA    | IMP-02.2          | done   | —                                                        |
-| IMP-02.5 | Shape requirements with the Backend Chapter                                             | AC    | IMP-02.4          | later  | —                                                        |
-| IMP-02.6 | Propose architecture through the Tech Challenges Board                                  | AC    | IMP-02.5, CH-10.7 | later  | —                                                        |
-| IMP-02.7 | Agree cross-team test data strategy beyond Portal MVP                                   | AC    | IMP-02.6          | later  | —                                                        |
-| IMP-02.8 | Monitor DA delivering Portal member creation (last ticket)                              | DA    | IMP-02.4          | done   | Monitor DA working on member creation initiative         |
-| IMP-02.9 | Observe DA delivering the last Portal member-creation ticket (monitored, not AC's task) | DA    | —                 | doing  | Monitor DA delivering last Portal member-creation ticket |
+| ID       | Step                                                                                    | Owner | Depends on | Status  | Card                                                     |
+| -------- | --------------------------------------------------------------------------------------- | ----- | ---------- | ------- | -------------------------------------------------------- |
+| IMP-02.1 | Agree Tech Challenges Board route for member creation                                   | AC    | —          | done    | —                                                        |
+| IMP-02.2 | Clarify scope and limits in Pico architecture discovery                                 | AC    | —          | done    | —                                                        |
+| IMP-02.3 | Scope Portal Web MVP as a Jira initiative                                               | AC    | IMP-02.2   | done    | —                                                        |
+| IMP-02.4 | Draft lookup, state-sourcing and disposable-state requirements                          | DA    | IMP-02.2   | done    | —                                                        |
+| IMP-02.5 | Shape requirements with the Backend Chapter                                             | AC    | IMP-02.4   | dropped | —                                                        |
+| IMP-02.6 | Propose architecture through the Tech Challenges Board                                  | AC    | IMP-02.5   | dropped | —                                                        |
+| IMP-02.7 | Agree cross-team test data strategy beyond Portal MVP                                   | AC    | IMP-02.6   | dropped | —                                                        |
+| IMP-02.8 | Monitor DA delivering Portal member creation (last ticket)                              | DA    | IMP-02.4   | done    | Monitor DA working on member creation initiative         |
+| IMP-02.9 | Observe DA delivering the last Portal member-creation ticket (monitored, not AC's task) | DA    | —          | done    | Monitor DA delivering last Portal member-creation ticket |
 
 ## Status & Next Action
 
-**Status:** In progress — Portal member creation is delivered as a Jira initiative (brief: [Dynamic Member Creation & Lookup For Portal Automation](../context/jira-initiatives/01-portal-dynamic-member-creation.md); earlier ID INI-01). This record keeps the wider test-data architecture direction; the Jira initiative holds the scoped Web MVP.
+**Status:** Done — the Portal automation final PR is in, as confirmed by AC; the delivery was tracked as a Jira initiative under this improvement.
 
-**Next action:** Observe DA delivering the last Portal member-creation ticket (IMP-02.9) and see it out. The wider steps (IMP-02.5 to IMP-02.7) are parked pending CH-13 (2027 transition); when the Jira initiative completes, decide with CH-13 whether IMP-02 closes.
+**Next action:** None set; no user-confirmed task is currently recorded.
 
 ## Outcome
 
-- Completed: 
-- Logged achievement: 
+- Achievement: [Guided the team to add portal automation](../achievements/2026.md).

@@ -4,7 +4,7 @@ tag: QA metrics
 type: improvement
 status: in-progress
 horizon: later
-updated: 2026-11-16
+updated: 2026-12-14
 pillars: [P6]
 focus: [productivity]
 jd: [JD-09]
@@ -181,29 +181,25 @@ Source: [2026-11-04 Platform Technical Lead](../context/discovery-calls/2026-11-
 
 - Triaged as **leave in a good place** ([CH-13](../challenges/13-2027-business-direction-transition.md)): record the QA flow baseline from the JQL queries and document it (IMP-04.13), and **don't wire up Report Portal**. IMP-04.8, IMP-04.11 and IMP-04.12 dropped; the card "Learn how to setup Report Portal for automation metrics" moved to Backlog and kept (AC: it may be useful in the new set-up).
 
+### 2026-12-14 (review)
+
+- AC confirmed IMP-04 remains a later, lower-priority initiative and reports one open task: "Update Claude/Copilot to have a metrics dashboard". The roadmap entry is a placeholder for that task, conceptually linked to a future metrics placeholder; no separate placeholder or dashboard implementation is asserted.
+- The previous first-up JQL tasks are deferred. Their former shared card mapping is no longer represented as current; if that Notion card remains open, it needs manual review. No Notion changes were made.
+
 ## Roadmap
 
-| ID        | Step                                                                                                 | Owner | Depends on         | Status  | Card                                                                 |
-|-----------|------------------------------------------------------------------------------------------------------|-------|--------------------|---------|----------------------------------------------------------------------|
-| IMP-04.1  | Agree five QA flow measures, Jira-first                                                              | AC    | —                  | done    | —                                                                    |
-| IMP-04.2  | Set up Jira placeholders for metrics and coverage                                                    | AC    | IMP-04.1           | next    | Build first JQL queries into Jira and document results in Confluence |
-| IMP-04.3  | Write first JQL queries                                                                              | AC    | IMP-04.2           | next    | Build first JQL queries into Jira and document results in Confluence |
-| IMP-04.4  | Complete Jira discovery checklist with Delivery or Jira admin                                        | AC    | —                  | later   | —                                                                    |
-| IMP-04.5  | Vibe-code Jira metric tool for gaps                                                                  | AC    | IMP-04.3           | later   | Vibe-code metric tool using Jira API                                 |
-| IMP-04.6  | Produce one-team proof-of-concept baseline                                                           | AC    | IMP-04.3, IMP-04.4 | later   | —                                                                    |
-| IMP-04.7  | Agree metrics home alongside the Confluence tidy-up                                                  | AC    | IMP-06.2           | later   | —                                                                    |
-| IMP-04.8  | Set up Report Portal access with PDEX; compare with Claude reports                                   | AC    | —                  | dropped | —                                                                    |
-| IMP-04.9  | Build a separate Jira dashboard from the JQL queries                                                 | AC    | IMP-04.3           | later   | —                                                                    |
-| IMP-04.10 | Test an AI coverage check over Jira tickets and comments ("did we test x?"), filtered by people      | AC    | IMP-04.3           | later   | —                                                                    |
-| IMP-04.11 | Learn how to set up Report Portal for automation metrics                                             | AC    | —                  | later   | Learn how to setup Report Portal for automation metrics              |
-| IMP-04.12 | Decide where to wire Report Portal first; populate it and build dashboards                           | AC    | IMP-04.11          | dropped | —                                                                    |
-| IMP-04.13 | Record the QA flow baseline from the JQL queries and document it in Confluence (handover checkpoint) | AC    | IMP-04.3           | next    | Build first JQL queries into Jira and document results in Confluence |
+| ID        | Step                                                                       | Owner | Depends on | Status  | Card                                              |
+| --------- | -------------------------------------------------------------------------- | ----- | ---------- | ------- | ------------------------------------------------- |
+| IMP-04.1  | Agree five QA flow measures, Jira-first                                    | AC    | —          | done    | —                                                 |
+| IMP-04.8  | Set up Report Portal access with PDEX; compare with Claude reports         | AC    | —          | dropped | —                                                 |
+| IMP-04.12 | Decide where to wire Report Portal first; populate it and build dashboards | AC    | —          | dropped | —                                                 |
+| IMP-04.14 | Update Claude/Copilot to have a metrics dashboard                          | AC    | —          | doing   | Update Claude/Copilot to have a metrics dashboard |
 
 ## Status & Next Action
 
-**Status:** In progress — marked **leave in a good place** in the 2027 transition triage (CH-13, 2026-11-10).
+**Status:** In progress — later priority; one reported open task.
 
-**Next action:** Finish the first JQL queries and document the baseline in Confluence (IMP-04.3, IMP-04.13). Report Portal is not being wired up.
+**Next action:** Update Claude/Copilot to have a metrics dashboard (IMP-04.14).
 
 _Superseded 2026-11-10:_ Meet the relevant Delivery Manager or Jira administrator to complete the Jira discovery checklist, then produce a one-team proof of concept using native Jira reports first. Use a refreshable analysis workbook only for measures Jira cannot calculate accurately.
 

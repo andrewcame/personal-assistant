@@ -39,6 +39,7 @@ Exclude:
 - actions owned by someone else unless the user needs to chase, support, or decide something
 - routine task lists that belong in Notion and are only mentioned as background
 - speculative ideas with no commitment or clear next step
+- historical progress notes, closed/dropped roadmap rows, and retired initiative-brief actions that are not confirmed as current in the parent record
 - duplicate mentions of the same action
 
 ## Extraction Method
@@ -46,9 +47,10 @@ Exclude:
 1. Scan the scoped folders and files for action language such as `next action`, `follow-up`, `open question`, `open item`, `candidate`, `should`, `need to`, `review`, `check`, `raise`, `agree`, `define`, and `validate`.
 2. Read enough surrounding context to identify the actual outcome required.
 3. Deduplicate actions across records and keep the clearest source.
-4. Infer urgency only from dates, status, explicit sequencing, or leadership direction. Label other urgency as unknown rather than guessing.
-5. Separate a single actionable outcome from background context. Split compound actions only when they have different owners or destinations.
-6. Preserve uncertainty and flag where the user needs to clarify ownership, scope, or timing.
+4. Treat an active record's explicit `Next action` and `doing`/`next` roadmap rows as the current-action sources. Use dated progress, completed/dropped rows, and historical briefs as context only; if they conflict with the current status, flag the conflict rather than reviving the old action.
+5. Infer urgency only from dates, status, explicit sequencing, or leadership direction. Label other urgency as unknown rather than guessing.
+6. Separate a single actionable outcome from background context. Split compound actions only when they have different owners or destinations.
+7. Preserve uncertainty and flag where the user needs to clarify ownership, scope, or timing.
 
 ## Output
 

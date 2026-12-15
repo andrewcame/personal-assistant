@@ -4,7 +4,7 @@ tag: Exerp migration QA
 type: improvement
 status: in-progress
 horizon: now
-updated: 2026-11-26
+updated: 2026-12-14
 pillars: [P6, P8, P10]
 focus: [ownership]
 jd: [JD-12, JD-13, JD-17]
@@ -39,18 +39,22 @@ people: [GL, LC]
 
 - Opened following the GL discussion. AC already has a Notion outreach card; the meeting and scope are yet to be agreed.
 
+### 2026-12-14
+
+- AC confirmed one open action: reach out to LC (Project Manager, Exerp migration) during 2026. Scope remains uncertain; no specific date is set.
+- The previously listed card title includes the past week "w/c 30th Nov"; it has not been changed and should be checked manually.
+
 ## Roadmap
 
-| ID         | Step                                                   | Owner   | Depends on   | Status   | Ticket   | Card                             |
-| ---------- | ------------------------------------------------------ | ------- | ------------ | -------- | -------- | -------------------------------- |
-| IMP-21.1   | Reach out to LC about supporting the Exerp migration   | AC      | —            | doing    | —        | Reach out to LC w/c 30th Nov     |
-| IMP-21.2   | Agree scope and define QA work needed for migration    | AC      | IMP-21.1     | later    | —        | —                                |
+| ID | Step | Owner | Depends on | Status | Ticket | Card |
+| --- | ---- | ----- | ---------- | ------ | ------ | ---- |
+| IMP-21.3 | Reach out to LC about Exerp migration QA support | AC | — | next | — | Reach out to LC w/c 30th Nov |
 
 ## Status & Next Action
 
-**Status:** In progress — initial outreach pending; QA support is not yet scoped.
+**Status:** In progress — reach out to LC during 2026; scope remains uncertain.
 
-**Next action:** Reach out to LC (IMP-21.1).
+**Next action:** Reach out to LC about Exerp migration QA support during 2026; no specific date is set.
 
 ## Outcome
 

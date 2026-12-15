@@ -4,11 +4,11 @@ tag: Mobile coverage
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-26
+updated: 2026-12-14
 pillars: [P4, P8]
 focus: [automation]
 jd: [JD-05]
-jira: [APP-352, APP-353]
+jira: [APP-352, APP-353, APP-510]
 goals: []
 links: [CH-01, CH-13]
 people: []
@@ -24,7 +24,7 @@ _Renamed 2026-10-27 from "Population-Scale Mobile App Testing And Low-Incidence 
 
 The Mobile App is live, but only a small part of it has automated coverage, and the tests that exist are not yet reliable. The Appium framework is built but has only a few tests, held back by app-side issues (defects, PKCE, view hierarchy, automation IDs) and competing priorities. The team relies heavily on manual regression, and recent member-facing production issues have shown the risk.
 
-[Jira initiative brief — AI-led Appium first pass](../context/jira-initiatives/02-appium-ai-led-first-pass.md) (earlier ID INI-02) delivers the first phase: stabilise the existing tests, get them running reliably in the pipelines, then extend coverage to high-value, high-risk journeys.
+The earlier first phase aimed to stabilise existing Appium tests, get them running reliably in the pipelines, and extend coverage to high-value, high-risk journeys. Current confirmed work is recorded in this challenge's status and roadmap; it is separate from the Phase 2 population-scale questions below.
 
 ### Phase 2 — Population-Scale Testing And Low-Incidence Defects
 
@@ -55,7 +55,7 @@ The strategy needs to move beyond proving that isolated functions work and creat
 
 ## Questions To Explore
 
-_The questions below are for Phase 2. Phase 1 scope and questions sit in the [Jira brief](../context/jira-initiatives/02-appium-ai-led-first-pass.md)._
+_The questions below are for Phase 2; Phase 1 work and its current status are summarized in this challenge's history and roadmap._
 
 ### Scale And Detection
 
@@ -119,14 +119,13 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 - Current app issues keep unearthing defects that have always been there; each fix reveals another. They are hard to find in QA because testing is functional rather than like the app is used.
 - Question: how can we test on prod, alpha and beta builds?
 
-## Legacy Value
-
-- **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
-- **Worth keeping:** Mobile App has appropriate, reliable test coverage (Phase 1: stabilise existing tests; Phase 2: population-scale testing)
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
-
-
 ## Actions & Progress
+
+### 2026-12-14
+
+- Current priority: implement initial Appium coverage for the simplified app, targeting around 10 tests. Agree journeys that reflect the app changes, build the tests, and get them passing in the pipeline to support the Protect Peak mission. Android is in scope; revisit iOS after Android coverage is in place.
+- The work is split into three phases: AI enablement; new tests; tidy up. The phases have no separate status or ticket assignments recorded here.
+- Current Notion card: "Implement coverage for the simplified app". In-progress Jira ticket: [APP-510](https://puregym.atlassian.net/jira/browse/APP-510).
 
 ### 2026-11-25
 
@@ -136,34 +135,20 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 - CH-09.12 rescoping the Appium initiative is done. Start CH-09.13 implementing Android coverage for the simplified app, targeting around 10 tests.
 
-### 2026-11-16 (legacy review)
-
-- Moved to legacy at AC's review of every record under the 2027 transition: the new business direction overtakes it. Kept for reference; see Legacy Value below.
-
 ## Roadmap
 
-| ID       | Step                                                                                                                        | Owner | Depends on                | Status | Ticket  | Card                                             |
-|----------|-----------------------------------------------------------------------------------------------------------------------------|-------|---------------------------|--------|---------|--------------------------------------------------|
-| CH-09.1  | Phase 2: Analyse a recent low-incidence escaped app defect                                                                  | AC    | CH-09.8                   | later  | —       | —                                                |
-| CH-09.2  | Phase 2: Define PoC journey, member states and variations                                                                   | AC    | CH-09.1                   | later  | —       | —                                                |
-| CH-09.3  | Phase 2: Set execution count and frequency for target incidence                                                             | AC    | CH-09.2                   | later  | —       | —                                                |
-| CH-09.4  | Phase 2: Confirm per-run data generation and replay evidence                                                                | AC    | CH-09.2                   | later  | —       | —                                                |
-| CH-09.5  | Phase 2: Run PoC through the existing Appium pipeline                                                                       | AC    | CH-09.3, CH-09.4, CH-09.6 | later  | —       | —                                                |
-| CH-09.6  | Phase 1: Stabilise and baseline existing Appium tests (epic 1)                                                              | AC    | —                         | later  | APP-352 | —                                                |
-| CH-09.7  | Phase 1: Optimise pipeline runs for maximum value and benefit (epic 2)                                                      | AC    | CH-09.6                   | later  | APP-353 | —                                                |
-| CH-09.8  | Phase 1: Write simpler Appium tests for functionality not changing in the app simplification work (epic 3, not yet written) | AC    | CH-09.6                   | later  | —       | —                                                |
-| CH-09.9  | Phase 1: Receive the app simplification tickets so the third epic can be scoped                                             | AC    | —                         | done   | —       | —                                                |
-| CH-09.10 | Phase 1: Adopt dynamic member creation for the app's web journeys                                                           | AC    | IMP-02.8                  | later  | —       | —                                                |
-| CH-09.11 | Phase 1: Document remaining coverage after the first pass and define the follow-on                                          | AC    | CH-09.7                   | later  | —       | —                                                |
-| CH-09.12 | Rescope the Appium initiative for the simplified app: Android now, revisit iOS after coverage                               | AC    | —                         | done   | —       | Rescope Appium initiative for the simplified app |
-| CH-09.13 | Implement Android coverage for the simplified app                                                                           | AC    | CH-09.12                  | doing  | —       | Implement Android coverage for the simplified app |
-| CH-09.14 | Decide whether to reopen iOS coverage after the Android coverage is in place                                                | AC    | CH-09.13                  | later  | —       | —                                                |
+| ID       | Step                                                                                          | Owner | Depends on | Status | Ticket  | Card                                             |
+| -------- | --------------------------------------------------------------------------------------------- | ----- | ---------- | ------ | ------- | ------------------------------------------------ |
+| CH-09.9  | Phase 1: Receive the app simplification tickets so the third epic can be scoped               | AC    | —          | done   | —       | —                                                |
+| CH-09.12 | Rescope the Appium initiative for the simplified app: Android now, revisit iOS after coverage | AC    | —          | done   | —       | Rescope Appium initiative for the simplified app |
+| CH-09.13 | Implement coverage for the simplified app                                                     | AC    | CH-09.12   | doing  | APP-510 | Implement coverage for the simplified app        |
+| CH-09.14 | Decide whether to reopen iOS coverage after the Android coverage is in place                  | AC    | CH-09.13   | later  | —       | —                                                |
 
 ## Status & Next Action
 
-**Status:** Open — revived in Now on 2026-11-25; Android is the current implementation scope for the simplified app, with iOS retained in the overall initiative for a later decision.
+**Status:** In progress — initial Appium coverage for the simplified app is the current priority, with Android in scope and iOS to be revisited after Android coverage.
 
-**Next action (Phase 1):** Implement Android coverage for the simplified app (CH-09.13), targeting around 10 tests; revisit iOS after Android coverage.
+**Next action:** Implement the initial Appium tests for the simplified app through AI enablement, new tests, and tidy-up (CH-09.13; card "Implement coverage for the simplified app"; ticket APP-510). Target around 10 tests across agreed journeys reflecting the app changes, and get them passing in the pipeline to support Protect Peak. Revisit iOS after Android coverage is in place.
 
 **Next action (Phase 2, later):**
 
@@ -183,5 +168,4 @@ _From the Ideas triage on 2026-10-16 ([ideas log](../state/ideas-log.md))._
 
 ## Related
 
-- [Jira initiative brief — AI-led Appium first pass](../context/jira-initiatives/02-appium-ai-led-first-pass.md) — delivers Phase 1.
 - [Challenge 01 — Mobile Automation Strategy (Appium vs Maestro)](01-mobile-automation-strategy.md) — addresses framework direction, ownership, and layered automation; this challenge addresses execution scale, representative population behaviour, varied state and data, and low-incidence defect detection.

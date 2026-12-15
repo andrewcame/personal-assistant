@@ -18,7 +18,7 @@ _Written to the [people-records standard](README.md#writing-standard): dated, ob
 ### Current Focus
 
 - Lead QA owning quality and test automation across Website platforms (Astro-powered web applications, Web Teams 1, 2 and 3).
-- Leading the Dynamic Member Creation initiative ([INI-01](../context/jira-initiatives/01-portal-dynamic-member-creation.md)) from 2026-10-08.
+- Led the Dynamic Member Creation delivery ([IMP-02](../improvements/02-dynamic-member-creation-and-test-data.md)) from 2026-10-08; IMP-02 closed after the Portal automation final PR.
 
 ### Strengths And Specialist Knowledge
 
@@ -39,7 +39,7 @@ _Written to the [people-records standard](README.md#writing-standard): dated, ob
 ## Development
 
 - **Current development goal:** demonstrate Staff-level impact through visible Website ownership (including Web 3), initiative leadership, and enough familiarity with Mobile App and Payments to contribute beyond a single domain.
-- **Evidence so far:** Website platform ownership across three Web teams; automation improvement backlog; agreed to lead backend integration testing as an initiative (2026-09-22); leading INI-01 (2026-10-08).
+- **Evidence so far:** Website platform ownership across three Web teams; automation improvement backlog; agreed to lead backend integration testing as an initiative (2026-09-22); led the Dynamic Member Creation delivery (IMP-02, from 2026-10-08).
 - **Evidence still needed for Staff:** sustained hands-on Website ownership including Web 3; cross-platform contribution; constructive communication when disagreeing; proactive surfacing of risks and blockers; measurable outcomes from automation or test-data work.
 - **Support offered:** initiative-shaped work rather than open-ended epics; manager as second reviewer for the automation backlog; coaching on people management (DA line-manages JS); test-data approach to be worked through with the Principal Engineer.
 - **Promotion discussion status:** Exploring.
@@ -148,8 +148,8 @@ Lead the dynamic member creation initiative so Portal automation can run consist
 ### 2026-10-08 - Objectives and communication
 
 - Type: Direct conversation and manager feedback
-- Observation: DA assigned to lead INI-01 with Web cover expectations (see table). Some messages since 2026-09-22 have been abrupt; each instance has been addressed directly at the time, naming the impact and the expected approach.
-- Follow-up: Review INI-01 progress, cover, and communication at regular 1:1s.
+- Observation: DA assigned to lead the Dynamic Member Creation work (see IMP-02) with Web cover expectations (see table). Some messages since 2026-09-22 have been abrupt; each instance has been addressed directly at the time, naming the impact and the expected approach.
+- Follow-up at the time: Review the Dynamic Member Creation work, cover, and communication at regular 1:1s; the delivery later closed under IMP-02.
 
 ## Year-End Evidence (2026)
 
@@ -178,7 +178,7 @@ _Feeds calibration prep and the end-of-year review. Add dated, linked evidence t
 
 _AC, 2026-11-11. Manager's perspective for calibration prep and the EOY review, read alongside the evidence and the Observations above._
 
-- **Strengths observed:** a very capable, detail-oriented engineer with strong technical understanding. Makes good progress when scope and direction are clear (consistent with the move to initiative-shaped work agreed 2026-09-22 and with INI-01).
+- **Strengths observed:** a very capable, detail-oriented engineer with strong technical understanding. Makes good progress when scope and direction are clear (consistent with the move to initiative-shaped work agreed 2026-09-22 and with the Dynamic Member Creation delivery in IMP-02).
 - **Line management:** new to line management, with one report (JS). His approach is light-touch so far. AC has little direct view of it yet; this is an area to develop.
 - **Development areas (as could be said to DA):**
   - Look beyond test execution to the bigger picture: how the work, and the way you communicate about it, lands with the teams and stakeholders around you. This builds on the communication expectation agreed on 2026-10-08.
@@ -213,6 +213,4 @@ _Operational actions live in Notion._
 
 - 2026-11-09: DA's top 3 WHAT, top 3 HOW and improvement areas received and recorded above. Verify the WEB-805 and WEB-856 details (dates, timings) in Jira before they are used in calibration or the review.
 - Agree the Staff QA Engineer evidence plan and review it through QA Lead Sync.
-- Review INI-01 progress and Web cover against the agreed expectations.
-- Align test-data strategy with the Principal Engineer.
 - If concerns persist despite support, follow the company performance process with the People Business Partner (records held there, not here).

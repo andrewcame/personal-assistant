@@ -4,14 +4,14 @@ tag: 2027 transition
 type: challenge
 status: open
 horizon: now
-updated: 2026-11-27
+updated: 2026-12-14
 pillars: [P1, P6]
 focus: [people, ownership]
 jd: []
 jira: []
 outcome:
 goals: []
-links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, IMP-20, IMP-21, CH-09, CH-14]
+links: [IMP-02, IMP-05, IMP-10, IMP-11, IMP-19, IMP-20, IMP-21, IMP-22, CH-09, CH-14]
 people: []
 ---
 
@@ -46,21 +46,23 @@ people: []
 
 - AC: confirming the handover timeline and who leads it (CH-13.3) is not needed in the new world; step dropped and its card removed. CH-13.4 promoted to doing with card "Confirm the QA team's 2027 remit and my role".
 
+### 2026-12-14 — current approach
+
+- AC confirmed the challenge remains open. For now, the team will carry on as it is and adjust the team through [IMP-22 Flat QA structure](../improvements/22-flat-qa-structure.md). The future remit, transition boundaries, and structure are not confirmed.
+
 ## Roadmap
 
-| ID      | Step                                                                                      | Owner | Depends on                | Status  | Ticket | Card                                                        |
-|---------|-------------------------------------------------------------------------------------------|-------|---------------------------|---------|--------|-------------------------------------------------------------|
-| CH-13.1 | Triage live challenges and improvements: finish, leave in a good place, or park           | AC    | —                         | done    | —      | Triage challenges and improvements for the 2027 transition  |
-| CH-13.2 | Find out what of our ecosystem remains (test packs, pipelines, environments, tools, docs) | AC    | —                         | done    | —      | Find out what of our ecosystem remains                      |
-| CH-13.3 | Confirm the handover timeline and who leads it on each side                               | AC    | CH-13.2                   | dropped | —      | Confirm the handover timeline and who leads it on each side |
-| CH-13.4 | Confirm the QA team's 2027 remit and AC's role                                            | AC    | —                         | doing   | —      | Confirm the QA team's 2027 remit and my role                |
-| CH-13.5 | Re-plan the horizons and driving theme for 2027 once the direction is confirmed           | AC    | CH-13.2, CH-13.3, CH-13.4 | later   | —      | —                                                           |
+| ID      | Step                                                                                      | Owner | Depends on | Status  | Ticket | Card                                                       |
+| ------- | ----------------------------------------------------------------------------------------- | ----- | ---------- | ------- | ------ | ---------------------------------------------------------- |
+| CH-13.1 | Triage live challenges and improvements: finish, leave in a good place, or park           | AC    | —          | done    | —      | Triage challenges and improvements for the 2027 transition |
+| CH-13.2 | Find out what of our ecosystem remains (test packs, pipelines, environments, tools, docs) | AC    | —          | done    | —      | Find out what of our ecosystem remains                     |
+| CH-13.3 | Confirm the handover timeline and who leads it on each side                               | AC    | CH-13.2    | dropped | —      | —                                                          |
 
 ## Status & Next Action
 
-**Status:** Open — migration timing, retained frontend scope, support ownership and handover remain to confirm; see the 2026-11-25 update.
+**Status:** Open — migration timing, retained frontend scope, support ownership, and the QA team's future remit remain unconfirmed. For now, continue the current approach; the proposed team adjustment is tracked in IMP-22.
 
-**Next action:** Confirm the QA team's 2027 remit and AC's role (CH-13.4).
+**Next action:** None set. For now, the team carries on as-is; proposed team adjustment remains a future scoping item in IMP-22.
 
 ## Outcome
 

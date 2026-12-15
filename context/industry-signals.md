@@ -166,7 +166,7 @@ Each theme carries the current position, how confident I am in it, the stance mi
 - **Source** — [DORA 2025 State of AI-assisted Software Development](https://dora.dev/research/2025/dora-report/), Google Cloud, plus the companion [DORA AI Capabilities Model](https://dora.dev/ai/capabilities-model/report/)
 - **Signal** — AI's primary role is as an *amplifier*: it magnifies whatever the organisation already is. The greatest returns come not from the tools but from a strategic focus on the underlying organisational system.
 - **Stance** — **Challenges**. It undercuts any assumption that pairing plus AI will itself deliver acceleration.
-- **So what** — If test data, environments, and feedback loops are weak, the new delivery model magnifies that weakness. This turns the environments and test-data work from a parallel strategic initiative into a **precondition** — useful and evidenced leverage when sequencing work with GL. Links to [Challenge 10](../challenges/10-pico-source-of-truth-and-exerp-dependent-test-strategy.md) and [Improvement 02](../improvements/02-dynamic-member-creation-and-test-data.md).
+- **So what** — If test data, environments, and feedback loops are weak, the new delivery model magnifies that weakness. This turns the environments and test-data work from a parallel strategic initiative into a **precondition** — useful and evidenced leverage when sequencing work with GL. The Portal member-creation delivery is recorded in [Improvement 02](../improvements/02-dynamic-member-creation-and-test-data.md); the broader test-data architecture remains unconfirmed and is not an open task.
 
 ### 2026-09-30 — Rework rate as the early warning of unchecked AI delivery
 

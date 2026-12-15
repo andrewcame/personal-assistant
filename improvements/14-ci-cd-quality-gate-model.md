@@ -4,7 +4,7 @@ tag: CI/CD gate
 type: improvement
 status: not-started
 horizon: later
-updated: 2026-11-16
+updated: 2026-12-14
 pillars: [P4, P6]
 focus: [automation]
 jd: [JD-08]
@@ -17,7 +17,7 @@ people: [AE]
 
 ## Context
 
-- Source: [60-day plan](../context/my-role/60-day-plan.md) and job-spec responsibility JD-08 (quality in CI/CD: runs, coverage signals, quality gates). Opened 2026-11-04 from the plan-only row in [horizons.md](../context/my-role/horizons.md). Assumed required until closed.
+- Source: [60-day plan](../context/my-role/60-day-plan.md) and job-spec responsibility JD-08 (quality in CI/CD: runs, coverage signals, quality gates). Opened 2026-11-04 from the plan-only row in [horizons.md](../context/my-role/horizons.md). This was the opening assumption; AC confirmed on 2026-12-14 that it remains relevant next year but is not a priority, with no current action.
 - Question to answer: what automated signals are visible to engineers throughout the pipeline, not just at the end?
 
 ## Objective
@@ -35,6 +35,10 @@ people: [AE]
 
 - AC marked this a carry-forward candidate for the new role (bigger test improvements). Horizon Later; no cards until the new remit is known.
 
+### 2026-12-14
+
+- AC says this can happen next year and remains relevant, but is not a priority. No current action is set.
+
 ### 2026-11-04
 
 - Opened from the plan-only row in horizons.md.
@@ -46,20 +50,18 @@ Source: [2026-11-04 Platform Technical Lead](../context/discovery-calls/2026-11-
 - AE and AC agreed staging should carry more value as a gate: the business does not want issues in prod, so staging has to catch them.
 - AE's idea: a staging soak. After a developer merges, the change deploys to staging and is held there for a set time (for example an hour) while a large set of tests runs and monitoring watches; then it is promoted to prod. Mechanisms to hold a change from going further already exist.
 - Constraint: balance against what the business and developers need; do not slow delivery. Backend coverage in staging (IMP-11 Backend tests) is the first priority, because it makes the soak worth having.
-- Added IMP-14.2 to design the soak with AE once there is test coverage to run in it.
+- The proposed staging soak would depend on backend test coverage; no delivery task is currently confirmed.
 
 ## Roadmap
 
 | ID | Step | Owner | Depends on | Status | Card |
-|----|------|-------|------------|--------|------|
-| IMP-14.1 | Define the quality gate standard and list gaps against current state | AC | — | later | — |
-| IMP-14.2 | Design a staging soak (hold after merge while tests and monitoring run, then promote) with AE, balanced against delivery speed | AC | IMP-11.4 | later | — |
+| --- | ---- | ----- | ---------- | ------ | ---- |
 
 ## Status & Next Action
 
-**Status:** Not started — Later.
+**Status:** Not started — relevant next year, but not a priority.
 
-**Next action:** Revisit when capacity frees up (IMP-14.1).
+**Next action:** None.
 
 ## Outcome
 

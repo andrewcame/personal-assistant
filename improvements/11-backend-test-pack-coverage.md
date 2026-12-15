@@ -4,7 +4,7 @@ tag: Backend tests
 type: improvement
 status: legacy
 horizon: legacy
-updated: 2026-11-16
+updated: 2026-12-14
 pillars: [P4, P8]
 focus: [automation]
 jd: [JD-05]
@@ -34,6 +34,10 @@ people: [TMW, JFG, AE]
 - Related: [CH-10 — Pico Source-Of-Truth And Exerp-Dependent Test Strategy](../challenges/10-pico-source-of-truth-and-exerp-dependent-test-strategy.md) (test-tier rules for Exerp-dependent tests)
 
 ## Actions & Progress
+
+### 2026-12-14
+
+- AC says backend pack coverage may still be needed, but frontend work is the priority in light of the business decision. This remains legacy/backlog work with no current action; it has not been delivered or cancelled permanently.
 
 ### 2026-11-16 (legacy review)
 
@@ -86,27 +90,21 @@ Source: [Leadership Direction, 2026-11-10](../context/leadership-direction.md); 
 
 - **Legacy from 2026-11-16** (2027 transition, [CH-13](../challenges/13-2027-business-direction-transition.md)): kept, not planned. No To Do cards and no roadmap duty; its Notion Backlog cards are closed once their detail is captured here.
 - **Worth keeping:** Backend test pack covers priority services
-- **Revive if:** the 2026 work carries into early February 2027, or the 2027 remit makes this relevant again.
+- **Revive if:** AC confirms the backend pack work is needed after the frontend priority is addressed.
 - **Notion card detail captured 2026-11-16 (cards archived 2026-11-16):**
   - Card "Set up the backend test coverage initiative with TMW and JFG" (High, due 2026-11-13): create the Jira initiative for backend test coverage (parent IMP-11); agree with TMW that her scoped proposal (TMW-O6, due end of December) is the first deliverable, with JFG's coverage work as input; have a pointer ready for calibration. Card "Investigate Exerp Assistant not showing all products": no detail beyond the title.
 
 ## Roadmap
 
-| ID       | Step                                                                                                                          | Owner | Depends on         | Status | Card                                                         |
-|----------|-------------------------------------------------------------------------------------------------------------------------------|-------|--------------------|--------|--------------------------------------------------------------|
-| IMP-11.1 | List backend pack coverage gaps across the priority backend services                                                          | AC    | —                  | done   | —                                                            |
-| IMP-11.2 | Check what the Backend and AI chapters are doing on backend tests                                                             | AC    | —                  | later  | —                                                            |
-| IMP-11.3 | Fix Kafka Web Sender and decide whether to expand its use                                                                     | AC    | IMP-11.1           | later  | —                                                            |
-| IMP-11.4 | Agree priority gaps and owners; add the tests                                                                                 | AC    | IMP-11.1, IMP-11.2 | later  | —                                                            |
-| IMP-11.5 | Flesh out a flagged integration tier: select real-Exerp tests, flag them in the packs, decide blocking vs overnight-and-alert | AC    | CH-10.5            | later  | —                                                            |
-| IMP-11.6 | Set up the backend test coverage initiative with TMW and JFG (TMW-O6 scoped proposal due end of December)                     | AC    | —                  | later  | —                                                            |
-| IMP-11.7 | Investigate Exerp Assistant not showing all products                                                                          | AC    | —                  | later  | —                                                            |
+| ID       | Step                                                                 | Owner | Depends on | Status | Card |
+| -------- | -------------------------------------------------------------------- | ----- | ---------- | ------ | ---- |
+| IMP-11.1 | List backend pack coverage gaps across the priority backend services | AC    | —          | done   | —    |
 
 ## Status & Next Action
 
-**Status:** On hold — not started; moved to Later on 2026-11-10 because of the 2027 direction preview (CH-13). The coverage review has identified general gaps in Exerp Adapter and Basket tests.
+**Status:** Legacy — possible future relevance; frontend work is the priority. Backend coverage has not been delivered or cancelled permanently.
 
-**Next action:** None. Close with `outcome: none` once CH-13 confirms what of our ecosystem remains (for example, whether the backend test pack is kept).
+**Next action:** None; no current action is confirmed.
 
 ## Outcome
 

@@ -54,8 +54,6 @@ def bullets(block: str) -> list[str]:
 # ---------------------------------------------------------------- sources
 
 REF_RE = re.compile(r"^((?:CH|IMP)-\d\d)(?:\.\d+)?\b[^—]*—\s*(.+)$")
-# Notion cards tagged before initiatives were folded into their parent record
-LEGACY_TAGS = {"INI-01": "IMP-02", "INI-02": "CH-09"}
 
 
 def entries(block: str) -> list[dict]:
@@ -92,6 +90,7 @@ def records() -> tuple[list[dict], list[dict]]:
             "horizon": fm.get("horizon"), "updated": fm.get("updated"), "age": age(fm.get("updated")),
             "pillars": fm.get("pillars", []), "focus": fm.get("focus", []), "links": fm.get("links", []),
             "jira": fm.get("jira", []), "jd": fm.get("jd", []), "outcome": fm.get("outcome"),
+            "noCurrentAction": check.has_no_current_action(r["text"]),
             "nextStep": nxt, "closed": fm.get("status") in check.CLOSED, "file": check.rel(r["path"]),
             "roadmap": roadmap,
         })
@@ -101,15 +100,21 @@ def records() -> tuple[list[dict], list[dict]]:
 def record_id(value: str) -> str:
     """Notion Record values are '<ID> <tag>'; match on the ID."""
     rid = value.split(" ", 1)[0]
-    return LEGACY_TAGS.get(rid, rid)
+    return rid
 
 
 def horizons() -> dict:
     text = check.read(ROOT / "context" / "my-role" / "horizons.md")
-    theme = re.search(r"\*\*Get off the microsites\.\*\*(.*?)\n", text)
-    meta = re.search(r"_Set (\d{4}-\d{2}-\d{2}) from ([^(]+?)\s*\(", text)
-    return {"theme": strip_md("Get off the microsites." + (theme.group(1) if theme else "")),
-            "themeSet": meta.group(1) if meta else None, "themeSource": meta.group(2).strip() if meta else None}
+    theme_block = section(text, "Driving Theme")
+    current = re.search(
+        r"^\*\*(.+?)\s+\(([^,]+),\s*(\d{4}-\d{2}-\d{2})\)\.\*\*\s*(.*)$",
+        theme_block, re.M,
+    )
+    return {
+        "theme": strip_md(f"{current.group(1)}. {current.group(4)}") if current else "",
+        "themeSet": current.group(3) if current else None,
+        "themeSource": current.group(2).strip() if current else None,
+    }
 
 
 def achievements() -> list[dict]:
@@ -243,8 +248,8 @@ def task_list(c: dict, cards: list[dict], snap: dict | None) -> list[dict]:
 
 
 def this_week(recs: list[dict], snap: dict | None) -> dict:
-    """To-do-led view. Each open challenge/improvement is asked: does it have a task?
-    A To Do card on AC -> Focus. No card for the work -> Needs attention. Also builds each record's task list."""
+    """To-do-led view. Confirmed first-up work needs a card; explicit no-action records do not.
+    A To Do card on AC -> Focus. Missing cards for confirmed work -> Needs attention."""
     ciis = [r for r in recs if not r["closed"]]
     all_cards = card_map(snap)
     horizon_order = {"now": 0, "next": 1, "later": 2}
@@ -271,6 +276,8 @@ def this_week(recs: list[dict], snap: dict | None) -> dict:
         # Now work needs a To Do card; Next work needs a Backlog card.
         needed = tasks if c["horizon"] == "now" else cards
         if snap is None or c["horizon"] not in ("now", "next") or c["status"] == "on-hold" or needed:
+            continue
+        if c["noCurrentAction"] and not first_up:
             continue
         card_word = "To Do" if c["horizon"] == "now" else "Backlog card"
         if first_up:

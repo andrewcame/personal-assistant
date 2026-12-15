@@ -7,7 +7,7 @@ How AC works with this harness day to day. Agreed 2026-10-15; adjust as it beds 
 1. **Ideas** — AC adds them to the Notion Ideas page as they come, free-form. The agent checks and triages them (Friday), ticking each once processed.
 2. **To-dos** — AC adds them to the Notion To Do board as they come. The agent checks them and pulls long-running or record-tagged cards into the matching CII.
 3. **Developments** — AC messages new calls, ideas, decisions and challenges in a new chat in this project. The agent files them into the repo (neutral record, "Not recorded" line) and keeps CIIs, horizons and `state/now.md` current.
-4. **Suggestions** — the agent proposes improvements monthly (industry scan + horizon review), and flags anything urgent in the weekly report.
+4. **Suggestions** — the agent surfaces candidate improvements monthly (industry scan + horizon review) and confirms they are relevant and active with AC before turning them into tracked work; it flags only confirmed urgent actions in the weekly report.
 5. **Two-way monitoring** — the agent keeps roadmaps and Notion in step: every first-up step owned by AC has a card named in the roadmap's `Card` column; completed cards move roadmap steps on; new records get a `Record` tag option. When the last step of a challenge or improvement completes, Capture asks where the result goes (your achievements, a team member's evidence, both or neither).
 6. **Approval** — nothing is committed without AC's OK. Notion card writes (create, retag, move column) are applied and listed afterwards for awareness; deleting, archiving and moving to Done still need AC's OK. AC pushes to GitHub.
 
@@ -48,7 +48,7 @@ To run any of these by hand, or without Claude, paste the matching prompt from [
 
 | When | Routine |
 |---|---|
-| 1st of the month | Industry scan on current Now themes; horizon review (re-plan, consolidate learnings, turn plan items and job-spec gaps into records) |
+| 1st of the month | Industry scan on current Now themes; horizon review (re-plan, consolidate learnings, discuss plan items and job-spec gaps as candidate sources; create records only when AC confirms relevance and active intent) |
 | Quarterly | Run all evals; roll up long context files into `context/archive/`; cross-review of the quarter's changes |
 | 2026-11-02 | Calibration prep for the 11 November session (tracked in [IMP-08](../improvements/08-2026-objectives-calibration-and-eoy-reviews.md)) |
 

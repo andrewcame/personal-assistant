@@ -3,8 +3,8 @@ id: IMP-20
 tag: Portal E2E
 type: improvement
 status: not-started
-horizon: next
-updated: 2026-11-25
+horizon: now
+updated: 2026-12-14
 pillars: [P4, P8, P9]
 focus: [automation]
 jd: [JD-05, JD-07]
@@ -37,18 +37,21 @@ people: []
 
 - Opened in Next. AC will use the old microsite test cases as context for the AI-led approach; build follows member creation.
 
+### 2026-12-14
+
+- AC confirmed IMP-02 is done, so Portal E2E can now be scoped. The single open task is to create an initiative and assign it to TMW. No initiative has been created or assigned.
+
 ## Roadmap
 
-| ID       | Step                                                           | Owner | Depends on         | Status | Ticket | Card                               |
-|----------|----------------------------------------------------------------|-------|--------------------|--------|--------|------------------------------------|
-| IMP-20.1 | Scope Portal E2E coverage using the old microsite test cases   | AC    | —                  | next   | —      | Scope AI-led Portal E2E automation |
-| IMP-20.2 | Build and verify AI-led Portal E2E tests after member creation | AC    | IMP-20.1, IMP-02.8 | later  | —      | —                                  |
+| ID | Step | Owner | Depends on | Status | Ticket | Card |
+| --- | ---- | ----- | ---------- | ------ | ------ | ---- |
+| IMP-20.3 | Create initiative | AC | — | next | — | — |
 
 ## Status & Next Action
 
-**Status:** Not started — Next. Implementation depends on Portal member creation.
+**Status:** Not started — IMP-02 is done; the current action is to create the initiative.
 
-**Next action:** Scope the approach and coverage using the old microsite test cases; build after member creation is ready.
+**Next action:** Create initiative to scope Portal E2E and assign it to TMW. No initiative is created yet.
 
 ## Outcome
 

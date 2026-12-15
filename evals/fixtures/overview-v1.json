@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "generated_at": "2040-01-15T12:00:00+00:00",
+  "sections": {
+    "focus": {
+      "status": "unavailable",
+      "observed_at": null,
+      "freshness": "unknown",
+      "provenance": [{"source": "notion-todo", "href": null}],
+      "items": null,
+      "message": "Notion source unavailable"
+    },
+    "todo": {
+      "status": "unavailable",
+      "observed_at": null,
+      "freshness": "unknown",
+      "provenance": [{"source": "notion-todo", "href": null}],
+      "items": null,
+      "message": "Notion source unavailable"
+    },
+    "ideas": {
+      "status": "unavailable",
+      "observed_at": null,
+      "freshness": "unknown",
+      "provenance": [{"source": "notion-ideas", "href": null}],
+      "items": null,
+      "message": "Notion source unavailable"
+    },
+    "plan": {
+      "status": "available",
+      "observed_at": "2040-01-15T12:00:00+00:00",
+      "freshness": "unknown",
+      "provenance": [{"source": "challenges", "href": null}, {"source": "improvements", "href": null}],
+      "items": [
+        {"id": "CH-01", "kind": "challenge", "horizon": "now", "record_status": "open", "notion_status": "unknown"},
+        {"id": "IMP-02", "kind": "improvement", "horizon": "next", "record_status": "in-progress", "notion_status": "unknown"}
+      ],
+      "message": null
+    },
+    "dates": {
+      "status": "available",
+      "observed_at": "2040-01-15T12:00:00+00:00",
+      "freshness": "unknown",
+      "provenance": [{"source": "upcoming", "href": null}],
+      "items": [{"date": "2040-02-01"}],
+      "message": null
+    },
+    "signals": {
+      "status": "available",
+      "observed_at": "2040-01-15T12:00:00+00:00",
+      "freshness": "unknown",
+      "provenance": [{"source": "leadership", "href": null}, {"source": "industry", "href": null}, {"source": "conversations", "href": null}],
+      "items": [
+        {"kind": "leadership", "count": 1, "latest_date": "2040-01-10"},
+        {"kind": "industry", "count": 1, "latest_date": "2040-01-11"},
+        {"kind": "conversations", "count": 1, "latest_date": "2040-01-09"}
+      ],
+      "message": null
+    }
+  }
+}

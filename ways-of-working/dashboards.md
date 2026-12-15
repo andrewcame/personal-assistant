@@ -11,7 +11,7 @@ Rebuild both after any change to records, `horizons.md`, `now.md` or the Notion 
 
 ## The Model In One Page
 
-1. **Source** → **challenge (CH) or improvement (IMP)**, tracked through **tasks**. Progress is recorded on it. Sources are calls, management direction, industry signals, the job spec, the 30/60/90-day plan and ideas; plan items and job-spec gaps with no record become a record (assumed required until closed).
+1. **Source** → a candidate **challenge (CH) or improvement (IMP)**, tracked through **tasks** once AC confirms the work is relevant and active. Progress is recorded on it. Sources include calls, management direction, industry signals, the job spec, the 30/60/90-day plan and ideas; plan items and job-spec gaps without records are prompts to discuss, not assumed commitments.
 2. **Tasks** are Notion To Do cards (tagged with the record ID in `Record`, named in the roadmap's `Card` column) for AC, and `## Roadmap` steps owned by someone else (monitored with a "Monitor …" card).
 3. **Jira initiative**: tracked only in Jira. It shows on the record as the optional `jira:` label (epic/ticket keys). There is no initiative record.
 4. **Done**: `outcome:` says where the result landed: AC's achievements, a team member's Year-End Evidence, both, or neither.
@@ -20,8 +20,8 @@ Rebuild both after any change to records, `horizons.md`, `now.md` or the Notion 
 
 | Section | Shows | Source of truth |
 |---|---|---|
-| **This week · Focus** | Open To Do cards, grouped by CH/IMP (cards still tagged with a retired INI- ID roll up into the parent) | `reports/notion-snapshot.json` (Notion sync) |
-| **This week · Needs attention** | Roadmap and Notion out of step: Now/Next CH/IMP with no open card (whoever owns the next step); open tagged cards no step names; Done cards whose step isn't done | roadmaps, snapshot |
+| **This week · Focus** | Open To Do cards, grouped by CH/IMP; unknown or retired tags are not mapped to a parent | `reports/notion-snapshot.json` (Notion sync) |
+| **This week · Needs attention** | Roadmap and Notion out of step: confirmed Now/Next actions with no open card; open tagged cards with no step; Done cards whose step isn't done. An explicit `Next action: None` with no first-up step is intentionally taskless. | roadmaps, snapshot |
 | **This week · Coming up** | Dated items not covered above | `state/now.md` → Upcoming |
 | **Three tiles** | Counts of the three panels above (this section only) | derived |
 | **Plan** | One card per open CH/IMP in Now / Next / Later (lane = `horizon:`): category, Jira keys, status, to-dos, next ticket | record front-matter and roadmaps; Notion snapshot |
@@ -51,7 +51,7 @@ Definitions: `context/_taxonomy.md` (hierarchy, fields, roadmap format). Validat
 | You want to… | Do this | Model tier |
 |---|---|---|
 | Add a task for a CH/IMP | A Notion To Do card with `Record` = the ID, then name its exact title in the step's `Card` column. If it is for someone else, add a roadmap step with their alias as Owner and a "Monitor …" card | Haiku-class |
-| Cover a plan item or job-spec gap | Open a CH/IMP for it (assumed required until you close it), add its `horizons.md` row, give it a roadmap | Sonnet |
+| Cover a plan item or job-spec gap | Confirm with AC that it is relevant and active, then open a CH/IMP, add its `horizons.md` row and roadmap | Sonnet |
 | Show Jira delivery | Add the epic/ticket keys to `jira:` on the CH/IMP; note status in its progress log | Haiku-class |
 | Change a target horizon | Edit `horizon:` on the record **and** its row in `horizons.md`; run check.py | Haiku-class |
 | Update the Upcoming panel | Edit the Upcoming bullets in `now.md` (`IMP-08 Short label — the point`, or `General — …`) | Haiku-class |
