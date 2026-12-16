@@ -54,7 +54,7 @@ Read [`context/notion-boards.md`](../../../context/notion-boards.md) first. It l
 1. Query the To-Do data source for cards that are open (Backlog, To Do) or were completed in the last 7 days. For tracked cards (below), also fetch the card body — AC may keep detail there rather than in the title.
 2. Split them:
    - **Weekly churn:** untagged cards opened and closed within the week. Report a count and a one-line flavour only.
-   - **Tracked:** cards tagged with a record ID, or in To Do for more than 14 days (Backlog cards are never flagged as long-open).
+   - **Tracked:** cards tagged with a record ID, or in To Do for more than 14 days (Backlog cards are never flagged as long-open). Flagged cards (WAITING or BLOCKED) are tracked too and never count as long-open.
 3. For tracked cards, propose: progress or blocker lines for the matching record; a possible achievement if a meaningful outcome completed (ask before logging); a nudge if a card has been open for a long time with no movement.
 4. Apply repo changes only after AC confirms; they follow the normal show-then-commit rule.
 
@@ -71,8 +71,9 @@ Read [`context/notion-boards.md`](../../../context/notion-boards.md) first. It l
      - A card for a step owned by someone else is titled "Monitor X", not "Do X".
      - Column rule: "To Do" means in progress. A card for a **Now** step sits in `To Do`; a card for a **Next** or **Later** step sits in `Backlog`. Fix any card in the wrong column (Flow 5, step 6).
 2. Before overwriting the snapshot, read the old one: any card that was open there and is now Done is a Done transition, which feeds Flow 6. Then write `reports/notion-snapshot.json` for the dashboard (no approval needed — it's a generated, git-ignored file):
-   `{"generated": "YYYY-MM-DD", "cards": [{"title", "status", "records": [...], "created", "due", "url"}], "ideas": {"untriaged": n, "processedTicked": n, "lastTriage": "YYYY-MM-DD" | null}}`
-   `url` is the card's Notion page URL in the form `https://app.notion.com/p/<32-character page id>` (always include `/p/`, or the link 404s; optional; the dashboard links each Focus to-do to it). The dashboard's Focus lists open To Do cards by their `records` tags. Unknown or retired record tags are not auto-mapped; leave them unchanged and flag them for user review.
+   `{"generated": "YYYY-MM-DD", "cards": [{"title", "status", "records": [...], "flag": "WAITING" | "BLOCKED" | null, "reason", "created", "edited", "due", "url"}], "ideas": {"untriaged": n, "processedTicked": n, "lastTriage": "YYYY-MM-DD" | null}}`
+   For each open card, `flag` is `WAITING` or `BLOCKED` when its `Record` values carry that flag, else null. For flagged cards only, `reason` is the first line of the card's description and `edited` is its last-edited date, so any card update resets the chase clock (read the card; it is a read-only check). Unflagged cards omit `reason` and may leave `edited` as-is.
+   `url` is the card's Notion page URL in the form `https://app.notion.com/p/<32-character page id>` (always include `/p/`, or the link 404s; optional; the dashboard links each Focus to-do to it). The dashboard's Focus lists open To Do cards by their `records` tags, excluding WAITING and BLOCKED cards. Unknown or retired record tags are not auto-mapped; leave them unchanged and flag them for user review.
    Include open cards and cards completed in the last 7 days. Convert any real names in titles to aliases (snapshot only; leave the Notion titles as they are). Count Ideas lines that are not ticked as `untriaged`.
 3. Rebuild the dashboards (`python scripts/report.py`, `python scripts/people_report.py`). Don't open the output; see [dashboards.md](../../../ways-of-working/dashboards.md) for what each panel reads.
 
@@ -91,6 +92,7 @@ For each open card, look for:
 
 7. **Missing relation** — any card (open or Done) whose `To-Do Completion` is empty: it is hidden from every view. Propose setting it (value in Flow 2, step 4). Check this first on every run.
 8. **Fortnightly Done clear-out** — a Done card that has not been edited for 14 days or more. Before proposing it, make sure its outcome is already in the matching record or achievement (Flow 3). Then propose archiving all such cards in one batch (move to Trash, restorable); never archive without AC's approval. Run this on the first sync of each fortnight (record the date of the last clear-out in `state/now.md`, in the Upcoming Done clear-out line, as "last clear-out: YYYY-MM-DD"). Cards that fed an open record's progress line stay until that line is written.
+9. **Flagged cards** — a WAITING card with no edit for 7+ days goes on the chase list (who, what, since when). A BLOCKED card with no edit for 3+ days goes on the escalate list. Propose only: AC sets flags and decides the follow-up.
 
 Present one table (Card · Current status/tags · Evidence from the repo · Change). Apply column fixes, retags, renames and relation fixes directly and list them; propose only moves to Done and archiving for AC's approval. Repo changes that follow (marking steps done, new steps) go through the normal show-then-commit rule.
 

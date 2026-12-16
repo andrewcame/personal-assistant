@@ -20,7 +20,7 @@ Rebuild both after any change to records, `horizons.md`, `now.md` or the Notion 
 
 | Section | Shows | Source of truth |
 |---|---|---|
-| **This week · Focus** | Open To Do cards, grouped by CH/IMP; unknown or retired tags are not mapped to a parent | `reports/notion-snapshot.json` (Notion sync) |
+| **This week · Focus** | Open To Do cards, excluding WAITING and BLOCKED cards, grouped by CH/IMP; unknown or retired tags are not mapped to a parent | `reports/notion-snapshot.json` (Notion sync) |
 | **This week · Needs attention** | Roadmap and Notion out of step: confirmed Now/Next actions with no open card; open tagged cards with no step; Done cards whose step isn't done. An explicit `Next action: None` with no first-up step is intentionally taskless. | roadmaps, snapshot |
 | **This week · Coming up** | Dated items not covered above | `state/now.md` → Upcoming |
 | **Three tiles** | Counts of the three panels above (this section only) | derived |
@@ -69,6 +69,6 @@ Definitions: `context/_taxonomy.md` (hierarchy, fields, roadmap format). Validat
 
 ## Known Limits
 
-- No Waiting on panel or logic (removed 2026-10-27): there is no reliable signal yet for what is waiting on others. Steps owned by someone else show in Tasks with their owner.
+- Waiting and blocked: `report.py --week` lists WAITING and BLOCKED cards from the snapshot (`flag` from the card's Record values, `reason` from its description, `edited` date) with days since edit. Flagged cards are kept out of Focus but still satisfy the roadmap's card requirement in their column. The HTML dashboard does not show this panel yet. Steps owned by someone else show in Tasks with their owner.
 - Focus and Tasks are as fresh as the last Notion sync (`notion-snapshot.json`). Without the Notion MCP, paste the open To Do cards into a chat and ask for the snapshot to be written.
 - The `jd:` tags were assigned by inference from record titles on 2026-10-26; correct them in the record if a coverage gap looks wrong.
