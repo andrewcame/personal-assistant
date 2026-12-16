@@ -169,7 +169,7 @@ people: []
     def test_missing_snapshot_and_explicit_no_action(self):
         data = report.build()
         self.assertIsNone(data["notion"])
-        self.assertEqual(data["week"], {"focus": [], "noTodo": []})
+        self.assertEqual(data["week"], {"focus": [], "noTodo": [], "waiting": []})
         self.assertEqual(data["records"][0]["tasks"][0]["notion"], "Unknown")
         self.assertEqual(data["horizons"], {
             "theme": "Fictional theme. Test description.",
@@ -231,6 +231,43 @@ people: []
         self.assertEqual(data["records"][0]["tasks"][0]["notion"], "Card done")
         self.assertIn("Card is Done but step IMP-01.1 is not",
                       data["week"]["noTodo"][0]["issue"])
+
+    def test_flagged_cards_leave_focus_without_becoming_missing_cards(self):
+        for flag, threshold, action in (("WAITING", 7, "CHASE"), ("BLOCKED", 3, "ESCALATE")):
+            for days in (threshold - 1, threshold):
+                with self.subTest(flag=flag, days=days):
+                    self.put("reports/notion-snapshot.json", json.dumps({"cards": [{
+                        "title": "Fictional card", "status": "To Do",
+                        "records": ["IMP-01 Fictional one", flag],
+                        "reason": "Fictional dependency",
+                        "edited": (self.today - dt.timedelta(days=days)).isoformat(),
+                    }]}))
+                    data = report.build()
+                    self.assertEqual(data["week"]["focus"], [])
+                    self.assertEqual(data["week"]["noTodo"], [])
+                    self.assertEqual(data["records"][0]["tasks"][0]["notion"], "To Do")
+                    waiting = data["week"]["waiting"]
+                    self.assertEqual(len(waiting), 1)
+                    self.assertEqual((waiting[0]["id"], waiting[0]["days"],
+                                      waiting[0]["stale"]), ("IMP-01", days, days >= threshold))
+                    result, output = self.capture(report.main, ["report.py", "--week"])
+                    self.assertEqual(result, 0)
+                    suffix = f" - {action}" if days >= threshold else ""
+                    self.assertIn(f"{flag} IMP-01 Fictional card: Fictional dependency "
+                                  f"(last edit {days} days ago){suffix}\n", output)
+
+    def test_waiting_snapshot_flag_missing_edit_and_completed_card(self):
+        snapshot = {"cards": [
+            {"title": "Fictional card", "status": "To Do",
+             "records": ["IMP-01 Fictional one"], "flag": "WAITING"},
+            {"title": "Finished card", "status": "Done",
+             "records": ["IMP-01 Fictional one", "BLOCKED"], "edited": "2040-01-01"},
+        ]}
+        waiting = report.waiting_list(snapshot)
+        self.assertEqual(len(waiting), 1)
+        self.assertIsNone(waiting[0]["days"])
+        self.assertFalse(waiting[0]["stale"])
+        self.assertEqual(waiting[0]["reason"], "(no reason in description)")
 
     def test_people_board_contains_personal_evidence_and_team_counts(self):
         result, output = self.capture(people_report.main, ["people_report.py", "--json"])
