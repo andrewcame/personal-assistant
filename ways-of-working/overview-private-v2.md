@@ -135,19 +135,32 @@ The prior inventory and rendered view are never overwritten by a failed read.
 The independent harness must select and validate the matching receiver policy;
 the export command is not itself a complete dashboard launcher.
 
-For harness integration, `python scripts/notion_suite_adapter.py --no-ai`
-is a separate opt-in operational wrapper, optionally accepting the same
-`--inventory` path. It requires the harness's noninteractive, disabled-AI,
+For harness integration, `python scripts\notion_suite_adapter.py --no-ai
+--inventory <absolute-protected-saved-inventory> --presentation-config
+<absolute-producer-policy>` is a separate opt-in operational wrapper. The
+producer policy is exactly `{"schema_version":1,"view_model_version":4}`.
+The harness must supply `AC_HARNESS_PRESENTATION_PATH` together with the policy;
+the destination must be a new private file outside this repository. An
+explicit existing protected inventory is required even without presentation;
+there is no fallback to the repository cache.
+
+The wrapper requires the harness's noninteractive, disabled-AI,
 attempt, result and ready-marker environment variables and waits for the
 marker before collection or state creation. It imports the harness's existing
 `runner`, `contracts` and `store` APIs; the selected `ac_harness` package must
-be available to that process. The result is a bounded, atomic, content-free
-suite envelope. Authentication and collection failures are failed checks,
-not fresh observations; saved Ideas are skipped with no invented observation.
-An optional presentation destination is ignored and left untouched: this
-wrapper does not make the saved v4 view a fresh bridge presentation. The
-standalone exporter remains separately available, and launcher integration or
-live source execution is not implied by this offline wrapper.
+be available to that process. On entry it removes `NOTION_TOKEN` from its own
+environment and passes the value in memory to the Notion reader only; blank
+tokens produce `auth_required` when inventory is configured, without looking
+for another credential. The result is a bounded, atomic, content-free
+suite envelope. On a successful read, the paired sidecar wraps the protected
+v4 projection as `schema_version`, `source`, `suite_run_id` and `payload`,
+with the same run ID as the operational result. The operational To Do check
+records the actual read time; both v4 Notion sections remain saved-only with
+unknown freshness. Ideas are never read. The receiver must independently
+retain and validate its existing exact-text display policy; producer output
+does not grant new display approvals. Authentication, missing inventory and
+collection failures produce no sidecar or fresh observation. The standalone
+exporter remains separately available.
 
 `notion_timed_ideas.py` handles a 90-day read grant issued at explicit local
 consent before reading, followed by separate item confirmation. Its
